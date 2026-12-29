@@ -10,3 +10,4 @@ server/eval/actual.csv
 server/eval/photos/*
 !server/eval/photos/.gitkeep
 .netlify/
+DEPLOY.local.md
