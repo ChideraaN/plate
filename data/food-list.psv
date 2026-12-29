@@ -1,0 +1,267 @@
+# Which foods the app knows, and exactly where each number comes from.
+# Edit this, then run "npm run import" in scripts/. The import stops if a name doesn't match the source.
+#
+# source:   waf = FAO Western Africa table (by code). usda = USDA survey foods (by exact name). sr = USDA SR Legacy (by exact name).
+# density:  fao:<name>@<ref> = FAO density table. cup / cup:<portion> / halfcup = USDA grams per cup / 236.6 (spoon and floz work the same way). Blank = unknown, so the app asks for grams.
+# pieces:   small/medium/large = a USDA portion of the same food. Blank = can't be counted.
+# Adding << usda:<name> borrows the weight from a similar USDA food, and the app data says so.
+# flags:    fat = oil or butter is already in the numbers.
+#
+# id|name|food_type|state|source|density|pieces|flags|aliases
+#
+# --- rice
+white-rice|White rice, boiled|rice|cooked|usda:Rice, white, cooked, no added fat|fao:Rice, white, boiled@RC|||rice;boiled rice;steamed rice;steamed white rice;plain rice;cooked rice;cooked white rice;basmati rice;jasmine rice;long grain rice
+white-rice-oil|White rice, cooked with oil|rice|cooked|usda:Rice, white, cooked, made with oil|fao:Rice, boiled with fat@KEN||fat|rice with oil;buttered rice;oily rice
+brown-rice|Brown rice, boiled|rice|cooked|usda:Rice, brown, cooked, no added fat|cup:1 cup, cooked|||brown rice;cooked brown rice;wholegrain rice
+fried-rice|Fried rice|rice|cooked|usda:Rice, fried, NFS|cup||fat|egg fried rice;vegetable fried rice;nigerian fried rice;chinese fried rice;special fried rice
+chicken-fried-rice|Fried rice with chicken|rice|cooked|usda:Rice, fried, with chicken|cup||fat|chicken fried rice
+tomato-rice|Rice in tomato sauce, with oil|rice|cooked|usda:Rice, white, with tomatoes and/or tomato-based sauce, fat added|cup||fat|tomato rice;red rice;spanish rice
+rice-fish-veg|Rice with fish and vegetables (West African)|rice|cooked|waf:01_158|fao:Rice + meat + vegetable@KEN||fat|riz gras;thieboudienne;ceebu jen;benachin
+rice-beans-tomato|Rice and beans with tomato|rice|cooked|usda:Beans and rice, with tomatoes|cup||fat|rice and beans;rice and peas;beans and rice
+rice-cowpeas|Rice and cowpeas, boiled (waakye style)|rice|cooked|waf:03_143|fao:Rice + beans@KEN|||waakye;rice and cowpeas;rice and black eyed peas
+biryani-chicken|Chicken biryani|rice|cooked|usda:Biryani with chicken|cup||fat|biryani
+# --- pasta and noodles
+pasta|Pasta, boiled|pasta|cooked|usda:Pasta, cooked|fao:Pasta, short macaroni style, boiled@RC|||boiled pasta;cooked pasta;plain pasta;penne;fusilli;macaroni;boiled macaroni
+spaghetti|Spaghetti, boiled|pasta|cooked|usda:Pasta, cooked|fao:Pasta/ noodles, boiled@KEN|||boiled spaghetti;cooked spaghetti;plain spaghetti;linguine;tagliatelle
+wholewheat-pasta|Wholewheat pasta, boiled|pasta|cooked|usda:Pasta, whole grain, cooked|fao:Pasta, short macaroni style, boiled@RC|||whole wheat pasta;wholegrain pasta;brown pasta
+noodles|Noodles, boiled|pasta|cooked|usda:Noodles, cooked|fao:Pasta/ noodles, boiled@KEN|||egg noodles;boiled noodles;cooked noodles;plain noodles
+jollof-spaghetti|Jollof spaghetti|pasta|cooked|waf:01_157|fao:Noodles/pasta with fat@KEN||fat|jollof pasta;spaghetti jollof
+jollof-macaroni|Jollof macaroni with meat|pasta|cooked|waf:01_156|fao:Noodles/pasta with fat@KEN||fat|macaroni jollof
+mac-cheese|Macaroni cheese|pasta|cooked|usda:Macaroni or noodles with cheese|cup||fat|mac and cheese;macaroni and cheese
+pasta-tomato-meat|Pasta with tomato sauce, cheese and meat|pasta|cooked|usda:Pasta with tomato-based sauce, cheese and meat|cup||fat|pasta bake;baked pasta;spaghetti bolognese;pasta bolognese
+lasagne|Lasagne with meat|pasta|cooked|usda:Lasagna with meat, home recipe|cup||fat|lasagne;lasagna;beef lasagne
+# --- potatoes
+boiled-potato|Potatoes, boiled|potato|cooked|usda:Potato, boiled, from fresh, peel not eaten, no added fat|fao:Potato, english, boiled@KEN|small=1 small;medium=1 medium;large=1 large||potato;potatoes;boiled potato;boiled potatoes;new potatoes;baby potatoes
+roast-potato|Potatoes, roasted with oil|potato|cooked|usda:Potato, roasted, from fresh, peel not eaten, made with oil|cup|small=1 baby potato;medium=1 small;large=1 medium|fat|roast potato;roast potatoes;roasted potatoes
+baked-potato|Baked potato, no butter|potato|cooked|usda:Potato, baked, peel not eaten||small=1 small;medium=1 medium;large=1 large||jacket potato
+mashed-potato|Mashed potato|potato|cooked|usda:Potato, mashed, from fresh, made with milk|cup||fat|mash;mashed potatoes;creamed potato
+chips|Chips / French fries|potato|cooked|usda:Potato, french fries, NFS|cup|small=1 shoestring;medium=1 straight cut;large=1 wedge|fat|chips;fries;french fries;potato chips fried;fried potatoes
+sweet-potato|Sweet potato, boiled|potato|cooked|usda:Sweet potato, boiled, no added fat|fao:Sweet potato, boiled@KEN|small=1 small;medium=1 medium;large=1 large||sweet potatoes;boiled sweet potato
+sweet-potato-baked|Sweet potato, baked|potato|cooked|usda:Sweet potato, baked, no added fat||small=1 small;medium=1 medium;large=1 large||baked sweet potato;roast sweet potato
+sweet-potato-fried|Sweet potato, deep fried|potato|cooked|waf:02_083|||fat|fried sweet potato;sweet potato fries
+# --- swallows
+pounded-yam|Pounded yam|swallow|cooked|waf:02_097|cup:1 cup, cooked << usda:Fufu|||iyan;foutou of yam;yam foutou
+fufu|Fufu|swallow|cooked|usda:Fufu|cup:1 cup, cooked|||foufou;foofoo;cassava fufu;akpu
+fufu-plantain-oil|Plantain fufu with palm oil|swallow|cooked|waf:02_088|cup:1 cup, cooked << usda:Fufu||fat|plantain fufu
+gari-tomato|Gari porridge with tomato paste (to)|swallow|cooked|waf:02_095|cup:1 cup, cooked << usda:Fufu|||gari to
+to-maize-cassava|Maize and cassava flour porridge (to)|swallow|cooked|waf:01_166|cup:1 cup, cooked << usda:Fufu|||tuwo;tuo zaafi;maize to
+kenkey|Kenkey (fermented maize dough)|swallow|cooked|waf:01_099|cup:1 cup, cooked << usda:Fufu|||dokono
+maize-porridge-white|White maize meal porridge (to, ugali style)|swallow|cooked|waf:01_143|cup:1 cup, cooked << usda:Fufu|||ugali;sadza;nshima
+# --- yam, cassava, plantain
+boiled-yam|Yam, boiled|yam_plantain|cooked|waf:02_020|fao:Yam, boiled@KEN|||yam;boiled yam;white yam
+fried-yam|Yam, deep fried|yam_plantain|cooked|waf:02_082|||fat|fried yam;yam chips;yam fries;dundun
+boiled-cassava|Cassava, boiled|yam_plantain|cooked|waf:02_003|fao:Cassava, boiled@KEN|||cassava;yuca;boiled cassava
+boiled-cocoyam|Cocoyam, boiled|yam_plantain|cooked|waf:02_006|fao:Arrowroot/cocoyam, boiled@KEN|||cocoyam;taro;boiled cocoyam
+fried-plantain|Plantain, deep fried|yam_plantain|cooked|waf:02_084|cup << sr:Plantains, yellow, fried, Latino restaurant|medium=1 slice << usda:Plantain, cooked with oil|fat|dodo;fried plantain;fried plantain slices;deep fried plantain;kelewele;plantain
+fried-plantain-usda|Plantain, fried, softer (USDA restaurant)|yam_plantain|cooked|sr:Plantains, yellow, fried, Latino restaurant|cup|medium=1 slice << usda:Plantain, cooked with oil|fat|restaurant fried plantain
+plantain-oil|Plantain, cooked with a little oil|yam_plantain|cooked|usda:Plantain, cooked with oil|cup|medium=1 slice|fat|pan fried plantain;baked plantain
+boiled-plantain|Plantain, boiled|yam_plantain|cooked|usda:Plantain, cooked, no added fat|cup|medium=1 slice||boiled plantain;roasted plantain;boli
+plantain-chips|Plantain chips|snack|cooked|usda:Plantain chips|cup||fat|plantain crisps
+# --- bread and grains
+white-bread|White bread|bread|cooked|usda:Bread, white||small=1 small or thin/very thin slice;medium=1 medium or regular slice;large=1 large or thick slice||bread;sliced bread;slice of bread;bread slice;agege bread
+toast|White toast|bread|cooked|usda:Bread, white, toasted||small=1 small or thin/very thin slice;medium=1 medium or regular slice;large=1 large or thick slice||toast;slice of toast;toasted bread
+wholewheat-bread|Wholemeal bread|bread|cooked|waf:01_048||||brown bread;whole wheat bread;wholemeal toast;brown toast
+baguette|French bread|bread|cooked|usda:Bread, French or Vienna||small=1 small or thin/very thin slice;medium=1 medium or regular slice||baguette;ciabatta;crusty bread
+bread-roll|White bread roll|bread|cooked|usda:Roll, white, soft||small=1 miniature/small roll;large=1 large roll||roll;bread roll;bun;burger bun;brioche bun
+naan|Naan bread|bread|cooked|usda:Bread, naan||medium=1 Naan (10" dia)||naan
+pitta|Pitta bread|bread|cooked|usda:Bread, pita||small=1 small pita;medium=1 medium pita;large=1 large pita||pita;pita bread;pitta
+bagel|Bagel|bread|cooked|usda:Bagel||small=1 small;medium=1 regular;large=1 large||
+croissant|Croissant|bread|cooked|usda:Croissant||small=1 small croissant;medium=1 medium croissant;large=1 large croissant|fat|
+garlic-bread|Garlic bread|bread|cooked|usda:Garlic bread, from fast food / restaurant||small=1 small slice;medium=1 medium slice;large=1 large slice|fat|
+pancake|Pancake|bread|cooked|usda:Pancakes, plain, fast food / restaurant||small=1 small pancake;medium=1 medium pancake;large=1 large pancake|fat|pancakes
+couscous|Couscous, cooked|cereal|cooked|usda:Couscous, plain, cooked|cup:1 cup, cooked|||cooked couscous
+quinoa|Quinoa, cooked|cereal|cooked|usda:Quinoa, no added fat|cup:1 cup, cooked|||cooked quinoa
+bulgur|Bulgur wheat, cooked|cereal|cooked|usda:Bulgur, no added fat|cup:1 cup, cooked|||bulgur wheat;bulgur
+porridge-water|Porridge oats, made with water|cereal|cooked|usda:Oatmeal, regular or quick, made with water, no added fat|cup:1 cup, cooked|||oatmeal;porridge;oats
+porridge-milk|Porridge oats, made with milk|cereal|cooked|usda:Oatmeal, regular or quick, made with milk, no added fat|cup:1 cup, cooked|||porridge with milk;oatmeal with milk
+cornflakes|Cornflakes, no milk|cereal|ready|usda:Cereal, corn flakes, plain|fao:Breakfast cereal, type Corn flakes@RC|||corn flakes;cereal;breakfast cereal
+granola|Granola, no milk|cereal|ready|usda:Cereal, granola|cup|||muesli
+jollof-fonio|Jollof fonio with fish|cereal|cooked|waf:01_164|||fat|fonio jollof
+# --- beans
+blackeyed-beans|Black-eyed beans, boiled|beans|cooked|waf:03_007|fao:Cowpeas, dried, boiled@KEN|||beans;cowpeas;black eyed peas;blackeyed peas;boiled beans
+stewed-blackeyed|Black-eyed beans, cooked with fat|beans|cooked|usda:Blackeyed peas, from dried|cup||fat|ewa;stewed beans;ewa agoyin;beans porridge
+cowpea-fritter|Fried cowpea pancakes (akara style)|beans|cooked|waf:03_154|||fat|akara;kosai;bean cakes;acaraje
+cowpea-steamed|Steamed cowpea paste (moin moin style, no oil)|beans|cooked|waf:03_152||||moin moin;moi moi
+baked-beans|Baked beans|beans|cooked|usda:Baked beans|cup|||beans in tomato sauce
+kidney-beans|Kidney beans, cooked|beans|cooked|usda:Kidney beans, from dried, no added fat|fao:Kidney beans, dry, boiled@KEN|||red kidney beans
+chickpeas|Chickpeas, cooked|beans|cooked|usda:Chickpeas, from dried, no added fat|cup|||garbanzo beans
+lentils|Lentils, cooked|beans|cooked|usda:Lentils, from dried, no added fat|fao:Lentils, green, small, boiled@RC|||dal;dhal;daal
+hummus|Hummus|sauce|ready|usda:Hummus, plain|spoon:1 tablespoon|||houmous
+tofu|Tofu|beans|ready|usda:Soybean curd|cup:1 cup (1/2" cubes)|||
+# --- poultry
+chicken-breast|Chicken breast, grilled, no skin|poultry|cooked|usda:Chicken breast, grilled without sauce, skin not eaten||small=1 small breast;medium=1 medium breast;large=1 large breast||grilled chicken breast;chicken breast;grilled chicken;roast chicken breast
+chicken-thigh|Chicken thigh, grilled, with skin|poultry|cooked|usda:Chicken thigh, grilled without sauce, skin eaten||small=1 small thigh;medium=1 medium thigh;large=1 large thigh||grilled chicken thigh;chicken thigh;grilled chicken thigh skin on;roast chicken thigh
+chicken-thigh-noskin|Chicken thigh, grilled, no skin|poultry|cooked|usda:Chicken thigh, grilled without sauce, skin not eaten||small=1 small thigh;medium=1 medium thigh;large=1 large thigh||skinless chicken thigh;grilled chicken thigh skinless
+fried-chicken-thigh|Chicken thigh, fried in batter|poultry|cooked|usda:Chicken thigh, fried, coated, skin / coating eaten, from raw||small=1 small thigh;medium=1 medium thigh;large=1 large thigh|fat|fried chicken thigh
+drumstick|Chicken drumstick, grilled, with skin|poultry|cooked|usda:Chicken drumstick, grilled without sauce, skin eaten||small=1 small drumstick;medium=1 medium drumstick;large=1 large drumstick||grilled chicken drumstick;chicken drumstick;roast chicken drumstick;baked chicken drumstick
+fried-drumstick|Chicken drumstick, fried in batter|poultry|cooked|usda:Chicken drumstick, fried, coated, skin / coating eaten, from raw||small=1 small drumstick;medium=1 medium drumstick;large=1 large drumstick|fat|fried chicken drumstick
+chicken-wing|Chicken wing, grilled|poultry|cooked|usda:Chicken wing, grilled without sauce||small=1 drummette;medium=1 wing, any size||grilled chicken wing;chicken wings;grilled chicken wings;roast chicken wings
+fried-chicken-wing|Chicken wing, fried in batter|poultry|cooked|usda:Chicken wing, fried, coated, from raw||small=1 drummette;medium=1 wing, any size|fat|fried chicken wings
+chicken-leg|Chicken leg quarter, grilled, with skin|poultry|cooked|usda:Chicken leg, drumstick and thigh, grilled without sauce, skin eaten||small=1 small leg;medium=1 medium leg;large=1 large leg||chicken leg;grilled chicken leg;roast chicken leg
+fried-chicken|Fried chicken, in batter|poultry|cooked|usda:Chicken, NS as to part, fried, coated, skin / coating eaten||medium=1 piece|fat|southern fried chicken;fried chicken piece
+stewed-chicken|Chicken pieces, stewed, with skin|poultry|cooked|usda:Chicken, NS as to part, stewed, skin eaten||medium=1 piece||stewed chicken;boiled chicken;chicken in stew;chicken
+nuggets|Chicken nuggets|poultry|cooked|usda:Chicken nuggets, NFS||medium=1 nugget|fat|chicken nuggets
+turkey|Turkey, roasted, no skin|poultry|cooked|usda:Turkey, light and dark meat, roasted, skin not eaten||||roast turkey;turkey
+# --- meat
+beef-stewed|Beef, stewed|meat|cooked|usda:Beef, stew meat||||stewed beef;boiled beef;beef;beef pieces;beef chunks;assorted meat
+steak|Beef steak|meat|cooked|usda:Beef, steak, NFS||small=1 thin;medium=1 regular;large=1 thick||grilled steak;steak;sirloin steak
+mince|Beef mince, cooked|meat|cooked|usda:Beef, ground||||minced beef;ground beef;mince
+burger-patty|Beef burger patty|meat|cooked|usda:Beef, ground, patty||small=1 small patty;medium=1 medium patty||beef patty;burger patty
+goat|Goat meat, stewed|meat|cooked|waf:07_115||||goat;goat meat;stewed goat
+goat-grilled|Goat meat, grilled|meat|cooked|waf:07_114||||grilled goat;asun
+lamb|Lamb, cooked|meat|cooked|usda:Lamb, NS as to cut||||lamb;roast lamb;lamb chop;mutton
+pork|Pork, roasted|meat|cooked|usda:Pork, roast||small=1 regular/thin slice;large=1 thick slice||roast pork;pork
+pork-chop|Pork chop|meat|cooked|usda:Pork, chop, lean and fat eaten||small=1 thin;medium=1 regular;large=1 thick||grilled pork chop
+bacon|Bacon, cooked|meat|cooked|usda:Bacon, NS as to type of meat, cooked||medium=1 medium slice (yield after cooking)|fat|fried bacon;grilled bacon;bacon rashers
+sausage|Sausage, cooked|meat|cooked|usda:Sausage, NFS||small=1 breakfast size link;medium=1 piece||sausages;grilled sausage;fried sausage
+tripe|Beef tripe, stewed|meat|cooked|waf:07_092||||tripe;shaki;cow tripe
+liver|Beef liver, stewed|meat|cooked|waf:07_089||||liver
+oxtail|Oxtail|meat|cooked|usda:Beef, oxtails||||oxtails;stewed oxtail
+meatballs|Meatballs in sauce|meat|cooked|usda:Meatballs, NS as to type of meat, with sauce||medium=1 meatball with sauce|fat|meatball
+# --- fish
+fish-baked|Fish, baked or grilled|fish|cooked|usda:Fish, NS as to type, baked or broiled||small=1 small/regular fillet;large=1 large fillet|fat|grilled fish;baked fish;fish fillet;fish
+fish-fried|Fish, fried in batter|fish|cooked|usda:Fish, NS as to type, fried||small=1 small/regular fillet;large=1 large fillet|fat|fried fish;battered fish
+salmon|Salmon, grilled|fish|cooked|usda:Fish, salmon, grilled||small=1 small/regular fillet;large=1 large fillet||grilled salmon;baked salmon;salmon fillet;pan fried salmon
+cod|Cod, grilled|fish|cooked|usda:Fish, cod, grilled||small=1 small/regular fillet;large=1 large fillet||grilled cod;baked cod;white fish
+mackerel|Mackerel, grilled|fish|cooked|usda:Fish, mackerel, grilled||small=1 small/regular fillet;large=1 large fillet||grilled mackerel;titus fish;stewed mackerel
+fried-mackerel|Mackerel, fried in batter|fish|cooked|usda:Fish, mackerel, fried||small=1 small/regular fillet;large=1 large fillet|fat|fried mackerel
+tilapia|Tilapia, grilled|fish|cooked|usda:Fish, tilapia, grilled||small=1 small/regular fillet;large=1 large fillet||grilled tilapia
+catfish|Catfish, grilled|fish|cooked|usda:Fish, catfish, grilled||small=1 small/regular fillet;large=1 large fillet||grilled catfish;point and kill
+tuna|Tuna, cooked|fish|cooked|usda:Fish, tuna, cooked||||tuna steak;tuna
+prawns|Prawns, cooked|fish|cooked|usda:Shrimp, steamed or boiled||small=1 tiny shrimp;medium=1 small/medium shrimp;large=1 prawn||shrimp;prawns;boiled shrimp;grilled prawns
+# --- eggs and dairy
+boiled-egg|Boiled egg|egg|cooked|usda:Egg, whole, boiled or poached||medium=1 egg||egg;boiled eggs;hard boiled egg;poached egg
+fried-egg|Fried egg|egg|cooked|usda:Egg, whole, fried with oil||medium=1 egg|fat|fried eggs
+scrambled-egg|Scrambled egg or omelette|egg|cooked|usda:Egg omelet or scrambled egg, made with oil||medium=1 egg|fat|scrambled eggs;omelette;omelet;fried egg omelette
+milk-whole|Whole milk|dairy|ready|usda:Milk, whole|fao:Milk, liquid, whole@DK|||milk;full fat milk
+milk-semi|Semi-skimmed milk|dairy|ready|usda:Milk, reduced fat (2%)|fao:Milk, liquid, partially skimmed@DK|||low fat milk;skimmed milk
+yogurt|Plain yogurt|dairy|ready|usda:Yogurt, whole milk, plain|fao:Yoghurt, plain, unsweetened@FNDDS 4.1|||yogurt;yoghurt;natural yogurt
+greek-yogurt|Greek yogurt, plain|dairy|ready|usda:Yogurt, Greek, whole milk, plain|cup|||greek yoghurt
+cheddar|Cheddar cheese|dairy|ready|usda:Cheese, Cheddar|cup:1 cup, shredded|medium=1 slice||cheese;grated cheese;cheese slice
+mozzarella|Mozzarella|dairy|ready|usda:Cheese, Mozzarella, NFS|cup:1 cup, shredded|medium=1 slice||
+feta|Feta cheese|dairy|ready|usda:Cheese, Feta|cup:1 cup, crumbled|||
+ice-cream|Vanilla ice cream|sweets|ready|usda:Ice cream, vanilla|fao:Ice cream, regular@FNDDS 4.1|medium=1 scoop||ice cream
+# --- vegetables and salad
+broccoli|Broccoli, cooked|vegetables|cooked|usda:Broccoli, fresh, cooked, no added fat|cup|medium=1 floweret||boiled broccoli;steamed broccoli
+carrots|Carrots, cooked|vegetables|cooked|usda:Carrots, fresh, cooked, no added fat|cup|medium=1 regular carrot||carrot;boiled carrots;steamed carrots
+green-beans|Green beans, cooked|vegetables|cooked|usda:Green beans, fresh, cooked, no added fat|fao:French green beans@KEN|||boiled green beans;steamed green beans
+mixed-veg|Mixed vegetables, cooked|vegetables|cooked|usda:Classic mixed vegetables, frozen, cooked, no added fat|cup|||mixed vegetables;steamed vegetables;vegetables
+peas-carrots|Peas and carrots, cooked|vegetables|cooked|usda:Peas and carrots, frozen, cooked, no added fat|cup|||peas and carrots
+peas|Peas, cooked|vegetables|cooked|sr:Peas, green, frozen, cooked, boiled, drained, without salt|halfcup|||green peas;boiled peas;garden peas
+sweetcorn|Sweetcorn, cooked|vegetables|cooked|sr:Corn, sweet, yellow, cooked, boiled, drained, without salt|fao:Corn/maize, green, sweet corn, boiled@KEN|||corn;sweet corn;corn on the cob;boiled corn
+spinach|Spinach, cooked|vegetables|cooked|usda:Spinach, fresh, cooked, no added fat|fao:Spinach, frozen, cooked@RC|||steamed spinach;boiled spinach
+spinach-oil|Spinach, cooked with oil|vegetables|cooked|usda:Spinach, fresh, cooked with oil|cup||fat|sauteed spinach;fried spinach
+cabbage|Cabbage, cooked|vegetables|cooked|usda:Cabbage, green, cooked, no added fat|cup|||boiled cabbage;steamed cabbage
+kale|Kale, cooked|vegetables|cooked|usda:Kale, fresh, cooked, no added fat|cup|||steamed kale
+cauliflower|Cauliflower, cooked|vegetables|cooked|usda:Cauliflower, fresh, cooked, no added fat|fao:Cauliflower, boiled@RC|medium=1 floweret||steamed cauliflower
+mushrooms|Mushrooms, cooked with oil|vegetables|cooked|usda:Mushrooms, fresh, cooked with oil|cup|medium=1 whole|fat|fried mushrooms;mushrooms;sauteed mushrooms
+okra|Okra, cooked|vegetables|cooked|usda:Okra, fresh, cooked, no added fat|cup|medium=1 pod||boiled okra
+aubergine|Aubergine, cooked with fat|vegetables|cooked|usda:Eggplant, cooked, fat added|cup|medium=1 slice|fat|eggplant;fried aubergine;fried eggplant
+tomatoes|Tomatoes, raw|salad|raw|usda:Tomatoes, raw|cup|small=1 cherry;medium=1 slice;large=1 whole||tomato;sliced tomato;sliced tomatoes;cherry tomatoes
+cucumber|Cucumber, raw|salad|raw|usda:Cucumber, raw|cup|medium=1 piece/slice||cucumber slices;sliced cucumber
+lettuce|Lettuce, raw|salad|raw|usda:Lettuce, raw|fao:Salad, green, leaves, raw@RC|||salad leaves;green salad;salad greens
+mixed-salad|Mixed salad, no dressing|salad|raw|usda:Lettuce, salad with assorted vegetables including tomatoes and/or carrots, no dressing|cup|||side salad;garden salad;salad;mixed salad
+onions|Onions, raw|salad|raw|usda:Onions, raw|fao:Onions, raw, cubed@RC|medium=1 slice||onion;sliced onion;red onion
+peppers|Sweet pepper, raw|salad|raw|usda:Peppers, raw, NFS|fao:Sweet pepper, raw, cubes@RC|medium=1 ring||bell pepper;peppers
+coleslaw|Coleslaw|salad|ready|usda:Coleslaw|cup||fat|
+potato-salad|Potato salad with mayonnaise|salad|ready|usda:Potato salad, made with mayonnaise|cup||fat|potato salad
+avocado|Avocado|fruit|raw|usda:Avocado, raw|cup|medium=1 slice;large=1 fruit||avocado slices;sliced avocado
+# --- fruit
+apple|Apple|fruit|raw|usda:Apple, raw||small=1 small;medium=1 medium||
+banana|Banana|fruit|raw|usda:Banana, raw|cup|medium=1 banana||
+orange|Orange|fruit|raw|usda:Orange, raw|cup|medium=1 fruit||
+grapes|Grapes|fruit|raw|usda:Grapes, raw|cup|medium=1 grape||
+strawberries|Strawberries|fruit|raw|usda:Strawberries, raw|cup|medium=1 fruit||strawberry
+blueberries|Blueberries|fruit|raw|usda:Blueberries, raw|cup|||
+mango|Mango|fruit|raw|usda:Mango, raw|cup|small=1 slice/chunk;large=1 mango||mango slices
+pineapple|Pineapple|fruit|raw|usda:Pineapple, raw|cup|small=1 chunk;medium=1 slice||pineapple chunks
+watermelon|Watermelon|fruit|raw|usda:Watermelon, raw||small=1 cube;large=1 medium wedge/slice||
+pear|Pear|fruit|raw|usda:Pear, raw|cup|medium=1 fruit||
+fruit-salad|Fruit salad|fruit|raw|usda:Fruit salad, fresh or raw, including citrus fruits, no dressing|cup|||mixed fruit
+# --- soups, stews and curries
+okra-soup|Okra soup with fish and palm oil|soup_stew|cooked|waf:14_019|fao:Soup, mixed@KEN||fat|okra soup;okro soup;draw soup;ila
+groundnut-soup|Groundnut soup with fish|soup_stew|cooked|waf:14_008|fao:Soup, mixed@KEN||fat|groundnut stew;peanut soup;peanut stew;maafe;mafe;groundnut sauce
+palm-oil-stew|Red palm oil stew with fish|soup_stew|cooked|waf:14_005|fao:Stew, vegetable + meat@KEN||fat|palm oil stew;banga
+palm-nut-soup|Palm nut soup with okra and fish|soup_stew|cooked|waf:14_024|fao:Soup, mixed@KEN||fat|palm nut soup;banga soup;ofe akwu
+tomato-stew-lamb|Tomato stew with lamb|soup_stew|cooked|waf:14_002|fao:Stew, vegetable + meat@KEN||fat|tomato stew;red stew;nigerian stew;stew;obe ata;ata dindin
+tomato-stew-fish|Tomato stew with fish|soup_stew|cooked|waf:14_003|fao:Stew, vegetable + meat@KEN||fat|fish stew
+spinach-stew|Spinach stew with fish|soup_stew|cooked|waf:14_004|fao:Stew, vegetable + meat@KEN||fat|efo riro;spinach stew;vegetable soup with fish;efo
+cassava-leaf-stew|Cassava leaf stew with fish and palm oil|soup_stew|cooked|waf:14_025|fao:Stew, vegetable + meat@KEN||fat|cassava leaves;cassava leaf soup;saka saka
+jute-soup|Jute leaf soup with fish and palm oil|soup_stew|cooked|waf:14_016|fao:Soup, mixed@KEN||fat|ewedu;jute mallow soup
+yassa|Yassa with lamb|soup_stew|cooked|waf:14_010|fao:Stew, vegetable + meat@KEN||fat|yassa;chicken yassa
+yam-pottage|Yam and vegetable stew|soup_stew|cooked|waf:02_086|||fat|yam porridge;asaro;yam pottage
+beef-stew|Beef stew|soup_stew|cooked|usda:Stew, beef|fao:Stew, meat@KEN||fat|irish stew;beef casserole
+chicken-stew|Chicken stew|soup_stew|cooked|usda:Stew, chicken|fao:Stew, meat@KEN||fat|chicken casserole
+chicken-curry|Chicken curry|soup_stew|cooked|usda:Chicken curry|cup||fat|curry;chicken tikka masala
+beef-curry|Beef curry|soup_stew|cooked|usda:Beef curry|cup||fat|
+chicken-soup|Chicken soup|soup_stew|cooked|usda:Soup, chicken|cup|||chicken pepper soup;pepper soup
+bean-soup|Bean soup|soup_stew|cooked|usda:Soup, bean|fao:Bean soup@S&W|||lentil soup
+# --- sauces, oils
+gravy|Gravy|sauce|ready|usda:Gravy, NFS|cup||fat|beef gravy;brown gravy
+ketchup|Ketchup|sauce|ready|usda:Ketchup|spoon:1 tablespoon|||tomato ketchup;red sauce
+mayo|Mayonnaise|sauce|ready|usda:Mayonnaise, regular|cup||fat|mayo
+salsa|Salsa|sauce|ready|usda:Salsa, NFS|cup|||tomato salsa
+soy-sauce|Soy sauce|sauce|ready|usda:Soy sauce|fao:Sauce, soy@FNDDS 4.1|||
+bolognese-sauce|Tomato and meat pasta sauce|sauce|cooked|usda:Spaghetti sauce with meat|cup||fat|bolognese;bolognese sauce;meat sauce
+cheese-sauce|Cheese sauce|sauce|cooked|usda:Cheese sauce|spoon:1 tablespoon||fat|
+white-sauce|White sauce|sauce|cooked|usda:White sauce or gravy|cup||fat|bechamel;creamy sauce
+guacamole|Guacamole|sauce|ready|usda:Guacamole, NFS|spoon:1 tablespoon|||
+veg-oil|Vegetable oil|oil_fat|ready|usda:Vegetable oil, NFS|fao:Oil, vegetable, soya@TB|||oil;cooking oil;sunflower oil;oil dressing
+olive-oil|Olive oil|oil_fat|ready|usda:Olive oil|fao:Oil, vegetable, olive@TB|||
+palm-oil|Red palm oil|oil_fat|ready|waf:11_004|fao:Oil, vegetable, palm@TB|||palm oil
+butter|Butter|oil_fat|ready|usda:Butter, NFS|fao:Butter@TB|medium=1 pat||melted butter
+coconut-milk|Coconut milk, for cooking|sauce|ready|usda:Coconut milk, used in cooking|floz:1 fl oz|||
+# --- drinks
+water|Water|drink|ready|usda:Water, NFS|fao:Water, liquid, 20 °C@TB|||still water;glass of water;sparkling water
+cola|Cola / fizzy drink|drink|ready|waf:12_024|fao:Orange soda (sweetened with sugar)@S&W|||coke;coca cola;cola;pepsi;fanta;sprite;soft drink;soda
+orange-juice|Orange juice|drink|ready|usda:Orange juice, 100%, NFS|fao:Orange juice@S&W|||
+apple-juice|Apple juice|drink|ready|usda:Apple juice, 100%|fao:Apple juice, canned or bottled, unsweetened, without added ascorbic acid@USDA|||juice;fruit juice
+smoothie|Fruit smoothie|drink|ready|usda:Fruit smoothie, NFS|cup|||smoothie
+tea|Tea, no milk or sugar|drink|ready|usda:Tea, hot, leaf, black|fao:Tea, liquid@FNDDS 4.1|||tea;black tea;green tea
+coffee|Coffee, no milk or sugar|drink|ready|usda:Coffee, brewed|fao:Coffee, brewed@FNDDS 4.1|||coffee;black coffee;americano
+latte|Latte|drink|ready|usda:Coffee, Latte|cup:1 cup (8 fl oz)|||flat white;white coffee
+cappuccino|Cappuccino|drink|ready|usda:Coffee, Cappuccino|cup:1 cup (8 fl oz)|||
+hot-chocolate|Hot chocolate|drink|ready|usda:Hot chocolate / cocoa, NFS|cup|||cocoa
+beer|Beer|drink|ready|usda:Beer|floz:1 fl oz|||lager;stout;guinness
+red-wine|Red wine|drink|ready|usda:Wine, red|fao:Wine, table, red@USDA|||wine
+white-wine|White wine|drink|ready|usda:Wine, white|fao:Wine, table, white@USDA|||prosecco
+palm-wine|Palm wine|drink|ready|waf:12_006||||
+# --- sweets, snacks, baking
+milk-chocolate|Milk chocolate|sweets|ready|waf:13_021||small=1 miniature/bite size;medium=1 fun/snack size << usda:Dark chocolate candy||chocolate;chocolate bar;milk chocolate bar;galaxy;dairy milk;galaxy chocolate
+dark-chocolate|Dark chocolate|sweets|ready|usda:Dark chocolate candy||small=1 miniature/bite size;medium=1 fun/snack size||
+white-chocolate|White chocolate|sweets|ready|usda:White chocolate candy||medium=1 fun/snack size||
+caramel|Caramel sweets|sweets|ready|usda:Candy, caramel||medium=1 piece||toffee;toffees
+gummy|Gummy sweets|sweets|ready|usda:Candy, gummy||medium=1 piece||haribo;jelly sweets;gummies
+hard-sweets|Boiled sweets|sweets|ready|usda:Candy, hard||||hard candy;lollipop
+marshmallow|Marshmallows|sweets|ready|usda:Candy, marshmallow|cup|small=1 miniature/bite size;medium=1 piece||marshmallow
+cookie|Chocolate chip cookie|sweets|cooked|usda:Cookie, chocolate chip, made from home recipe or purchased at a bakery||small=1 miniature/bite size;medium=1 medium;large=1 large|fat|cookie;cookies
+shortbread|Shortbread biscuit|sweets|cooked|usda:Cookie, shortbread||small=1 small;medium=1 medium;large=1 large|fat|biscuit;biscuits;shortbread
+brownie|Chocolate brownie|sweets|cooked|usda:Cookie, brownie, without icing||small=1 small or bite size;medium=1 medium;large=1 large|fat|brownie
+cake|Cake with icing|sweets|cooked|usda:Cake or cupcake, NFS|cup|small=1 cupcake, any size;large=1 piece/slice, any size|fat|cake;cupcake;slice of cake;birthday cake
+cheesecake|Cheesecake|sweets|cooked|usda:Cheesecake, plain|cup|medium=1 piece/slice, any size|fat|
+doughnut|Doughnut|sweets|cooked|usda:Doughnut, NFS||small=1 miniature;medium=1 doughnut|fat|donut;puff puff;bofrot
+muffin|Muffin|sweets|cooked|usda:Muffin, NFS||small=1 small;medium=1 medium;large=1 large|fat|
+sugar|Sugar|sweets|ready|waf:13_002|fao:Sugar, white@RC|||white sugar
+honey|Honey|sweets|ready|usda:Honey|cup|||
+jam|Jam|sweets|ready|usda:Jam|fao:Jam, sweetened@RC|||
+peanut-butter|Peanut butter|sauce|ready|usda:Peanut butter|spoon:1 tablespoon||fat|
+peanuts|Peanuts, roasted|snack|ready|usda:Peanuts, NFS|cup:1 cup, without shell, NS as to form|||groundnuts;roasted groundnuts;roasted peanuts
+almonds|Almonds|snack|ready|usda:Almonds, unsalted|cup|medium=1 nut||
+cashews|Cashews|snack|ready|usda:Cashews, NFS|cup|medium=1 nut||cashew nuts
+crisps|Potato crisps|snack|ready|usda:Potato chips, plain|fao:Potato chips@RC||fat|crisps;potato crisps
+tortilla-chips|Tortilla chips|snack|ready|usda:Tortilla chips, plain|cup|medium=1 chip|fat|nachos;doritos
+popcorn|Popcorn|snack|ready|usda:Popcorn, NFS|cup:1 cup, popped||fat|
+# --- whole meals
+pizza-cheese|Cheese pizza|meal|cooked|usda:Pizza, cheese, from restaurant or fast food, medium crust||medium=1 piece, NFS|fat|pizza;pizza slice;margherita pizza
+cheeseburger|Cheeseburger in a bun|meal|cooked|usda:Cheeseburger, NFS||medium=1 cheeseburger|fat|cheeseburger;cheese burger
+hamburger|Hamburger in a bun|meal|cooked|usda:Hamburger, NFS||medium=1 hamburger|fat|burger;beef burger;hamburger
+chicken-sandwich|Fried chicken burger|meal|cooked|usda:Chicken fillet sandwich, fried, from fast food||small=1 miniature/slider;medium=1 regular sandwich;large=1 large sandwich|fat|chicken burger;chicken sandwich
+gyro|Gyro / doner kebab in bread|meal|cooked|usda:Gyro sandwich||medium=1 sandwich, any size|fat|kebab;doner kebab;shawarma;gyros
+sandwich|Sandwich, meat and cheese type|meal|ready|usda:Sandwich, NFS||medium=1 regular;large=1 large|fat|sandwich
+burrito|Burrito|meal|cooked|usda:Burrito, NFS||small=1 miniature;medium=1 small/regular;large=1 large|fat|
+taco|Taco|meal|cooked|usda:Taco, NFS||small=1 miniature;medium=1 small/regular;large=1 large|fat|tacos
+samosa|Samosa|snack|cooked|usda:Samosa||small=1 small/individual;medium=1 regular/large|fat|samosas
+egg-roll|Spring roll / egg roll|snack|cooked|usda:Egg roll, meatless||small=1 miniature egg roll;medium=1 egg roll|fat|spring roll;spring rolls;egg roll
+meat-pastry|Beef pastry with vegetables (empanada)|snack|cooked|usda:Empanada, beef, with vegetables||small=1 small/individual;medium=1 regular/large|fat|meat pie;empanada;sausage roll
+sushi|Sushi|meal|ready|usda:Sushi, NFS||medium=1 piece||sushi roll;sushi rolls
+shepherds-pie|Shepherd's pie|meal|cooked|usda:Shepherd's pie|cup||fat|cottage pie

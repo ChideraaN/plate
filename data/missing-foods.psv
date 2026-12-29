@@ -1,0 +1,13 @@
+# Foods we looked for that have no entry of their own in the sources.
+# The app says so and offers the closest ones. It never picks one by itself.
+# name|aliases|food_type|closest ids
+Jollof rice|jollof;jollof rice|rice|tomato-rice;rice-fish-veg;fried-rice
+Egusi soup|egusi;egusi soup;melon seed soup|soup_stew|spinach-stew;groundnut-soup;palm-oil-stew
+Eba|eba;garri;gari|swallow|gari-tomato;fufu
+Amala|amala|swallow|pounded-yam;fufu
+Banku|banku|swallow|kenkey;fufu
+Suya|suya;kilishi|meat|goat-grilled;steak
+Ogbono soup|ogbono;ogbono soup|soup_stew|okra-soup;palm-nut-soup
+Bitterleaf soup|bitterleaf soup;bitter leaf soup;ofe onugbu|soup_stew|spinach-stew;cassava-leaf-stew
+Chin chin|chin chin|snack|shortbread;doughnut
+Zobo|zobo;bissap;sobolo;hibiscus drink|drink|apple-juice;cola

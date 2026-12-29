@@ -1,0 +1,16 @@
+{
+  "name": "plate-food-data",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "download": "bash download-food-data.sh",
+    "import": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON import-food-data.ts"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "read-excel-file": "^9.3.33"
+  }
+}

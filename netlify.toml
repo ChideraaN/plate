@@ -1,0 +1,15 @@
+[build]
+  command = "npm install --prefix server && npm install --prefix app && npm run build --prefix app"
+  publish = "app/dist/app/browser"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  directory = "server/netlify"
+
+# Lets a page such as /tabs/history open directly. /api is handled by the function.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.angular/
+.env
+.env.*
+!.env.example
+.DS_Store
+data/raw/
+server/eval/actual.csv
+server/eval/photos/*
+!server/eval/photos/.gitkeep
+.netlify/

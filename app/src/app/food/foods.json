@@ -1,0 +1,5444 @@
+{
+ "version": "1-6a7c9d63",
+ "sources": [
+  "FAO/INFOODS Food Composition Table for Western Africa (2019). FAO, Rome, 2020. Non-commercial use only without permission from FAO.",
+  "FAO/INFOODS Density Database Version 2.0 (2012). FAO, Rome. Non-commercial use only without permission from FAO.",
+  "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov. Public domain (CC0)."
+ ],
+ "foods": [
+  {
+   "id": "white-rice",
+   "name": "White rice, boiled",
+   "aliases": [
+    "rice",
+    "boiled rice",
+    "steamed rice",
+    "steamed white rice",
+    "plain rice",
+    "cooked rice",
+    "cooked white rice",
+    "basmati rice",
+    "jasmine rice",
+    "long grain rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 129,
+   "protein": 2.67,
+   "carbs": 28,
+   "fat": 0.28,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56205008",
+   "nutrientName": "Rice, white, cooked, no added fat",
+   "density": 0.73,
+   "densitySource": "FAO density v2: Rice, white, boiled (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "white-rice-oil",
+   "name": "White rice, cooked with oil",
+   "aliases": [
+    "rice with oil",
+    "buttered rice",
+    "oily rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 151,
+   "protein": 2.6,
+   "carbs": 27.2,
+   "fat": 3.12,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56205002",
+   "nutrientName": "Rice, white, cooked, made with oil",
+   "density": 0.7,
+   "densitySource": "FAO density v2: Rice, boiled with fat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "brown-rice",
+   "name": "Brown rice, boiled",
+   "aliases": [
+    "brown rice",
+    "cooked brown rice",
+    "wholegrain rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 123,
+   "protein": 2.43,
+   "carbs": 25.8,
+   "fat": 1.11,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56205018",
+   "nutrientName": "Rice, brown, cooked, no added fat",
+   "density": 0.824,
+   "densitySource": "FNDDS 56205018: 1 cup, cooked = 195 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "fried-rice",
+   "name": "Fried rice",
+   "aliases": [
+    "egg fried rice",
+    "vegetable fried rice",
+    "nigerian fried rice",
+    "chinese fried rice",
+    "special fried rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 174,
+   "protein": 3.84,
+   "carbs": 32.5,
+   "fat": 3.19,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58150310",
+   "nutrientName": "Rice, fried, NFS",
+   "density": 0.837,
+   "densitySource": "FNDDS 58150310: 1 cup = 198 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "chicken-fried-rice",
+   "name": "Fried rice with chicken",
+   "aliases": [
+    "chicken fried rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 173,
+   "protein": 7.28,
+   "carbs": 27.6,
+   "fat": 3.66,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58150320",
+   "nutrientName": "Rice, fried, with chicken",
+   "density": 0.837,
+   "densitySource": "FNDDS 58150320: 1 cup = 198 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "tomato-rice",
+   "name": "Rice in tomato sauce, with oil",
+   "aliases": [
+    "tomato rice",
+    "red rice",
+    "spanish rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 107,
+   "protein": 2,
+   "carbs": 19.4,
+   "fat": 2.18,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58160540",
+   "nutrientName": "Rice, white, with tomatoes and/or tomato-based sauce, fat added",
+   "density": 0.883,
+   "densitySource": "FNDDS 58160540: 1 cup = 209 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "rice-fish-veg",
+   "name": "Rice with fish and vegetables (West African)",
+   "aliases": [
+    "riz gras",
+    "thieboudienne",
+    "ceebu jen",
+    "benachin"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 157,
+   "protein": 3.9,
+   "carbs": 22,
+   "fat": 5.6,
+   "nutrientSource": "FAO WAFCT 2019: 01_158",
+   "nutrientName": "Moui naagdme (Burkina Faso)*: rice with fish and vegetables",
+   "density": 0.83,
+   "densitySource": "FAO density v2: Rice + meat + vegetable (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "rice-beans-tomato",
+   "name": "Rice and beans with tomato",
+   "aliases": [
+    "rice and beans",
+    "rice and peas",
+    "beans and rice"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 137,
+   "protein": 4.7,
+   "carbs": 21.9,
+   "fat": 3.46,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58160120",
+   "nutrientName": "Beans and rice, with tomatoes",
+   "density": 0.719,
+   "densitySource": "FNDDS 58160120: 1 cup = 170 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "rice-cowpeas",
+   "name": "Rice and cowpeas, boiled (waakye style)",
+   "aliases": [
+    "waakye",
+    "rice and cowpeas",
+    "rice and black eyed peas"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 125,
+   "protein": 6.2,
+   "carbs": 22.5,
+   "fat": 0.4,
+   "nutrientSource": "FAO WAFCT 2019: 03_143",
+   "nutrientName": "Cowpeas and rice, boiled (Burkina Faso)*",
+   "density": 0.75,
+   "densitySource": "FAO density v2: Rice + beans (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "biryani-chicken",
+   "name": "Chicken biryani",
+   "aliases": [
+    "biryani"
+   ],
+   "foodType": "rice",
+   "state": "cooked",
+   "kcal": 104,
+   "protein": 7.15,
+   "carbs": 13.6,
+   "fat": 2.38,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27243100",
+   "nutrientName": "Biryani with chicken",
+   "density": 0.828,
+   "densitySource": "FNDDS 27243100: 1 cup = 196 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "pasta",
+   "name": "Pasta, boiled",
+   "aliases": [
+    "boiled pasta",
+    "cooked pasta",
+    "plain pasta",
+    "penne",
+    "fusilli",
+    "macaroni",
+    "boiled macaroni"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 157,
+   "protein": 5.76,
+   "carbs": 30.7,
+   "fat": 0.92,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56130000",
+   "nutrientName": "Pasta, cooked",
+   "density": 0.55,
+   "densitySource": "FAO density v2: Pasta, short macaroni style, boiled (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "spaghetti",
+   "name": "Spaghetti, boiled",
+   "aliases": [
+    "boiled spaghetti",
+    "cooked spaghetti",
+    "plain spaghetti",
+    "linguine",
+    "tagliatelle"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 157,
+   "protein": 5.76,
+   "carbs": 30.7,
+   "fat": 0.92,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56130000",
+   "nutrientName": "Pasta, cooked",
+   "density": 0.59,
+   "densitySource": "FAO density v2: Pasta/ noodles, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "wholewheat-pasta",
+   "name": "Wholewheat pasta, boiled",
+   "aliases": [
+    "whole wheat pasta",
+    "wholegrain pasta",
+    "brown pasta"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 148,
+   "protein": 5.95,
+   "carbs": 29.9,
+   "fat": 1.7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56132990",
+   "nutrientName": "Pasta, whole grain, cooked",
+   "density": 0.55,
+   "densitySource": "FAO density v2: Pasta, short macaroni style, boiled (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "noodles",
+   "name": "Noodles, boiled",
+   "aliases": [
+    "egg noodles",
+    "boiled noodles",
+    "cooked noodles",
+    "plain noodles"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 137,
+   "protein": 4.51,
+   "carbs": 25,
+   "fat": 2.06,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56112000",
+   "nutrientName": "Noodles, cooked",
+   "density": 0.59,
+   "densitySource": "FAO density v2: Pasta/ noodles, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "jollof-spaghetti",
+   "name": "Jollof spaghetti",
+   "aliases": [
+    "jollof pasta",
+    "spaghetti jollof"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 210,
+   "protein": 4.3,
+   "carbs": 23.8,
+   "fat": 10.4,
+   "nutrientSource": "FAO WAFCT 2019: 01_157",
+   "nutrientName": "Jollof spaghetti (Burkina Faso)*: spaghetti in vegetable sauce",
+   "density": 0.8,
+   "densitySource": "FAO density v2: Noodles/pasta with fat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "jollof-macaroni",
+   "name": "Jollof macaroni with meat",
+   "aliases": [
+    "macaroni jollof"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 201,
+   "protein": 5.1,
+   "carbs": 20.5,
+   "fat": 10.6,
+   "nutrientSource": "FAO WAFCT 2019: 01_156",
+   "nutrientName": "Jollof macaroni (Burkina Faso)*: macaroni in tomato sauce with mutton",
+   "density": 0.8,
+   "densitySource": "FAO density v2: Noodles/pasta with fat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "mac-cheese",
+   "name": "Macaroni cheese",
+   "aliases": [
+    "mac and cheese",
+    "macaroni and cheese"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 223,
+   "protein": 8.68,
+   "carbs": 23.1,
+   "fat": 10.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58145110",
+   "nutrientName": "Macaroni or noodles with cheese",
+   "density": 0.972,
+   "densitySource": "FNDDS 58145110: 1 cup = 230 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "pasta-tomato-meat",
+   "name": "Pasta with tomato sauce, cheese and meat",
+   "aliases": [
+    "pasta bake",
+    "baked pasta",
+    "spaghetti bolognese",
+    "pasta bolognese"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 147,
+   "protein": 7.61,
+   "carbs": 13.3,
+   "fat": 7.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58146120",
+   "nutrientName": "Pasta with tomato-based sauce, cheese and meat",
+   "density": 1.057,
+   "densitySource": "FNDDS 58146120: 1 cup = 250 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "lasagne",
+   "name": "Lasagne with meat",
+   "aliases": [
+    "lasagne",
+    "lasagna",
+    "beef lasagne"
+   ],
+   "foodType": "pasta",
+   "state": "cooked",
+   "kcal": 206,
+   "protein": 13.6,
+   "carbs": 13.1,
+   "fat": 10.9,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58130015",
+   "nutrientName": "Lasagna with meat, home recipe",
+   "density": 1.057,
+   "densitySource": "FNDDS 58130015: 1 cup = 250 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "boiled-potato",
+   "name": "Potatoes, boiled",
+   "aliases": [
+    "potato",
+    "potatoes",
+    "boiled potato",
+    "boiled potatoes",
+    "new potatoes",
+    "baby potatoes"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 93,
+   "protein": 1.95,
+   "carbs": 21.5,
+   "fat": 0.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71103010",
+   "nutrientName": "Potato, boiled, from fresh, peel not eaten, no added fat",
+   "density": 0.59,
+   "densitySource": "FAO density v2: Potato, english, boiled (KEN)",
+   "pieces": {
+    "small": 130,
+    "medium": 170,
+    "large": 300
+   },
+   "piecesSource": "FNDDS 71103010",
+   "includesFat": false
+  },
+  {
+   "id": "roast-potato",
+   "name": "Potatoes, roasted with oil",
+   "aliases": [
+    "roast potato",
+    "roast potatoes",
+    "roasted potatoes"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 131,
+   "protein": 1.86,
+   "carbs": 20.4,
+   "fat": 4.84,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71104130",
+   "nutrientName": "Potato, roasted, from fresh, peel not eaten, made with oil",
+   "density": 0.676,
+   "densitySource": "FNDDS 71104130: 1 cup = 160 g",
+   "pieces": {
+    "small": 60,
+    "medium": 130,
+    "large": 170
+   },
+   "piecesSource": "FNDDS 71104130",
+   "includesFat": true
+  },
+  {
+   "id": "baked-potato",
+   "name": "Baked potato, no butter",
+   "aliases": [
+    "jacket potato"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 93,
+   "protein": 1.95,
+   "carbs": 21.4,
+   "fat": 0.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71101000",
+   "nutrientName": "Potato, baked, peel not eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 230,
+    "medium": 285,
+    "large": 400
+   },
+   "piecesSource": "FNDDS 71101000",
+   "includesFat": false
+  },
+  {
+   "id": "mashed-potato",
+   "name": "Mashed potato",
+   "aliases": [
+    "mash",
+    "mashed potatoes",
+    "creamed potato"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 114,
+   "protein": 2.15,
+   "carbs": 17.6,
+   "fat": 4.07,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71501010",
+   "nutrientName": "Potato, mashed, from fresh, made with milk",
+   "density": 1.057,
+   "densitySource": "FNDDS 71501010: 1 cup = 250 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "chips",
+   "name": "Chips / French fries",
+   "aliases": [
+    "chips",
+    "fries",
+    "french fries",
+    "potato chips fried",
+    "fried potatoes"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 225,
+   "protein": 2.5,
+   "carbs": 23.2,
+   "fat": 14.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71400990",
+   "nutrientName": "Potato, french fries, NFS",
+   "density": 0.254,
+   "densitySource": "FNDDS 71400990: 1 cup = 60 g",
+   "pieces": {
+    "small": 2,
+    "medium": 5,
+    "large": 9
+   },
+   "piecesSource": "FNDDS 71400990",
+   "includesFat": true
+  },
+  {
+   "id": "sweet-potato",
+   "name": "Sweet potato, boiled",
+   "aliases": [
+    "sweet potatoes",
+    "boiled sweet potato"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 82,
+   "protein": 1.64,
+   "carbs": 18,
+   "fat": 0.39,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 73405010",
+   "nutrientName": "Sweet potato, boiled, no added fat",
+   "density": 0.65,
+   "densitySource": "FAO density v2: Sweet potato, boiled (KEN)",
+   "pieces": {
+    "small": 80,
+    "medium": 150,
+    "large": 235
+   },
+   "piecesSource": "FNDDS 73405010",
+   "includesFat": false
+  },
+  {
+   "id": "sweet-potato-baked",
+   "name": "Sweet potato, baked",
+   "aliases": [
+    "baked sweet potato",
+    "roast sweet potato"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 82,
+   "protein": 1.64,
+   "carbs": 18,
+   "fat": 0.39,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 73403010",
+   "nutrientName": "Sweet potato, baked, no added fat",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 80,
+    "medium": 150,
+    "large": 235
+   },
+   "piecesSource": "FNDDS 73403010",
+   "includesFat": false
+  },
+  {
+   "id": "sweet-potato-fried",
+   "name": "Sweet potato, deep fried",
+   "aliases": [
+    "fried sweet potato",
+    "sweet potato fries"
+   ],
+   "foodType": "potato",
+   "state": "cooked",
+   "kcal": 324,
+   "protein": 3.1,
+   "carbs": 52.6,
+   "fat": 9.9,
+   "nutrientSource": "FAO WAFCT 2019: 02_083",
+   "nutrientName": "Sweet potato, deep fried in unfortified vegetable oil*",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "pounded-yam",
+   "name": "Pounded yam",
+   "aliases": [
+    "iyan",
+    "foutou of yam",
+    "yam foutou"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 97,
+   "protein": 1.8,
+   "carbs": 19.6,
+   "fat": 0.3,
+   "nutrientSource": "FAO WAFCT 2019: 02_097",
+   "nutrientName": "Kou saagbo (Burkina Faso)*: foutou of yam",
+   "density": 1.014,
+   "densitySource": "borrowed from Fufu, FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "fufu",
+   "name": "Fufu",
+   "aliases": [
+    "foufou",
+    "foofoo",
+    "cassava fufu",
+    "akpu"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 166,
+   "protein": 1.5,
+   "carbs": 33.6,
+   "fat": 2.99,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71970200",
+   "nutrientName": "Fufu",
+   "density": 1.014,
+   "densitySource": "FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "fufu-plantain-oil",
+   "name": "Plantain fufu with palm oil",
+   "aliases": [
+    "plantain fufu"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 181,
+   "protein": 1.2,
+   "carbs": 28.7,
+   "fat": 6.4,
+   "nutrientSource": "FAO WAFCT 2019: 02_088",
+   "nutrientName": "Fufu of ripe plantain with red palm oil (Burkina Faso)*",
+   "density": 1.014,
+   "densitySource": "borrowed from Fufu, FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "gari-tomato",
+   "name": "Gari porridge with tomato paste (to)",
+   "aliases": [
+    "gari to"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 134,
+   "protein": 0.7,
+   "carbs": 31.3,
+   "fat": 0.2,
+   "nutrientSource": "FAO WAFCT 2019: 02_095",
+   "nutrientName": "Porridge, tô, from gari and tomato paste (Burkina Faso)*",
+   "density": 1.014,
+   "densitySource": "borrowed from Fufu, FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "to-maize-cassava",
+   "name": "Maize and cassava flour porridge (to)",
+   "aliases": [
+    "tuwo",
+    "tuo zaafi",
+    "maize to"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 90,
+   "protein": 1.6,
+   "carbs": 19.6,
+   "fat": 0.3,
+   "nutrientSource": "FAO WAFCT 2019: 01_166",
+   "nutrientName": "Porridge, tô, from maize and cassava flour (Burkina Faso)*",
+   "density": 1.014,
+   "densitySource": "borrowed from Fufu, FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "kenkey",
+   "name": "Kenkey (fermented maize dough)",
+   "aliases": [
+    "dokono"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 139,
+   "protein": 3.7,
+   "carbs": 25.2,
+   "fat": 2.1,
+   "nutrientSource": "FAO WAFCT 2019: 01_099",
+   "nutrientName": "Maize dough, fermented (kenkey), from whole white maize with salt added, cooked",
+   "density": 1.014,
+   "densitySource": "borrowed from Fufu, FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "maize-porridge-white",
+   "name": "White maize meal porridge (to, ugali style)",
+   "aliases": [
+    "ugali",
+    "sadza",
+    "nshima"
+   ],
+   "foodType": "swallow",
+   "state": "cooked",
+   "kcal": 69,
+   "protein": 2,
+   "carbs": 12.5,
+   "fat": 0.8,
+   "nutrientSource": "FAO WAFCT 2019: 01_143",
+   "nutrientName": "Porridge, tô, from wholegrain white maize meal* (without salt)",
+   "density": 1.014,
+   "densitySource": "borrowed from Fufu, FNDDS 71970200: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "boiled-yam",
+   "name": "Yam, boiled",
+   "aliases": [
+    "yam",
+    "boiled yam",
+    "white yam"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 132,
+   "protein": 2.4,
+   "carbs": 26.8,
+   "fat": 0.4,
+   "nutrientSource": "FAO WAFCT 2019: 02_020",
+   "nutrientName": "Yam, tuber, pale, boiled* (without salt), drained",
+   "density": 0.79,
+   "densitySource": "FAO density v2: Yam, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "fried-yam",
+   "name": "Yam, deep fried",
+   "aliases": [
+    "fried yam",
+    "yam chips",
+    "yam fries",
+    "dundun"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 262,
+   "protein": 3.6,
+   "carbs": 39.6,
+   "fat": 8,
+   "nutrientSource": "FAO WAFCT 2019: 02_082",
+   "nutrientName": "Yam, tuber, deep fried in unfortified vegetable oil*",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "boiled-cassava",
+   "name": "Cassava, boiled",
+   "aliases": [
+    "cassava",
+    "yuca",
+    "boiled cassava"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 121,
+   "protein": 1.1,
+   "carbs": 27,
+   "fat": 0.3,
+   "nutrientSource": "FAO WAFCT 2019: 02_003",
+   "nutrientName": "Cassava, tuber, white flesh, boiled* (without salt), drained",
+   "density": 0.63,
+   "densitySource": "FAO density v2: Cassava, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "boiled-cocoyam",
+   "name": "Cocoyam, boiled",
+   "aliases": [
+    "cocoyam",
+    "taro",
+    "boiled cocoyam"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 143,
+   "protein": 3.4,
+   "carbs": 30.4,
+   "fat": 0.3,
+   "nutrientSource": "FAO WAFCT 2019: 02_006",
+   "nutrientName": "Cocoyam, tuber, white, boiled* (without salt), drained",
+   "density": 0.535,
+   "densitySource": "FAO density v2: Arrowroot/cocoyam, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "fried-plantain",
+   "name": "Plantain, deep fried",
+   "aliases": [
+    "dodo",
+    "fried plantain",
+    "fried plantain slices",
+    "deep fried plantain",
+    "kelewele",
+    "plantain"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 375,
+   "protein": 2.1,
+   "carbs": 51.7,
+   "fat": 16.9,
+   "nutrientSource": "FAO WAFCT 2019: 02_084",
+   "nutrientName": "Plantain, deep fried in unfortified vegetable oil*",
+   "density": 0.714,
+   "densitySource": "borrowed from Plantains, yellow, fried, Latino restaurant, SR 9447: 1 cup = 169 g",
+   "pieces": {
+    "medium": 25
+   },
+   "piecesSource": "borrowed from Plantain, cooked with oil, FNDDS 71900200",
+   "includesFat": true
+  },
+  {
+   "id": "fried-plantain-usda",
+   "name": "Plantain, fried, softer (USDA restaurant)",
+   "aliases": [
+    "restaurant fried plantain"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 236,
+   "protein": 1.42,
+   "carbs": 40.8,
+   "fat": 7.51,
+   "nutrientSource": "USDA SR Legacy 2018: SR 9447",
+   "nutrientName": "Plantains, yellow, fried, Latino restaurant",
+   "density": 0.714,
+   "densitySource": "SR 9447: 1 cup = 169 g",
+   "pieces": {
+    "medium": 25
+   },
+   "piecesSource": "borrowed from Plantain, cooked with oil, FNDDS 71900200",
+   "includesFat": true
+  },
+  {
+   "id": "plantain-oil",
+   "name": "Plantain, cooked with a little oil",
+   "aliases": [
+    "pan fried plantain",
+    "baked plantain"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 144,
+   "protein": 1.26,
+   "carbs": 30.9,
+   "fat": 3.24,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71900200",
+   "nutrientName": "Plantain, cooked with oil",
+   "density": 0.719,
+   "densitySource": "FNDDS 71900200: 1 cup = 170 g",
+   "pieces": {
+    "medium": 25
+   },
+   "piecesSource": "FNDDS 71900200",
+   "includesFat": true
+  },
+  {
+   "id": "boiled-plantain",
+   "name": "Plantain, boiled",
+   "aliases": [
+    "boiled plantain",
+    "roasted plantain",
+    "boli"
+   ],
+   "foodType": "yam_plantain",
+   "state": "cooked",
+   "kcal": 122,
+   "protein": 1.3,
+   "carbs": 31.8,
+   "fat": 0.35,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71900100",
+   "nutrientName": "Plantain, cooked, no added fat",
+   "density": 0.845,
+   "densitySource": "FNDDS 71900100: 1 cup = 200 g",
+   "pieces": {
+    "medium": 25
+   },
+   "piecesSource": "FNDDS 71900100",
+   "includesFat": false
+  },
+  {
+   "id": "plantain-chips",
+   "name": "Plantain chips",
+   "aliases": [
+    "plantain crisps"
+   ],
+   "foodType": "snack",
+   "state": "cooked",
+   "kcal": 531,
+   "protein": 2.28,
+   "carbs": 63.8,
+   "fat": 29.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71905410",
+   "nutrientName": "Plantain chips",
+   "density": 0.161,
+   "densitySource": "FNDDS 71905410: 1 cup = 38 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "white-bread",
+   "name": "White bread",
+   "aliases": [
+    "bread",
+    "sliced bread",
+    "slice of bread",
+    "bread slice",
+    "agege bread"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 267,
+   "protein": 9.43,
+   "carbs": 49.2,
+   "fat": 3.59,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51101000",
+   "nutrientName": "Bread, white",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 24,
+    "medium": 28,
+    "large": 43
+   },
+   "piecesSource": "FNDDS 51101000",
+   "includesFat": false
+  },
+  {
+   "id": "toast",
+   "name": "White toast",
+   "aliases": [
+    "toast",
+    "slice of toast",
+    "toasted bread"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 293,
+   "protein": 10.4,
+   "carbs": 54.1,
+   "fat": 3.94,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51101010",
+   "nutrientName": "Bread, white, toasted",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 22,
+    "medium": 25,
+    "large": 39
+   },
+   "piecesSource": "FNDDS 51101010",
+   "includesFat": false
+  },
+  {
+   "id": "wholewheat-bread",
+   "name": "Wholemeal bread",
+   "aliases": [
+    "brown bread",
+    "whole wheat bread",
+    "wholemeal toast",
+    "brown toast"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 232,
+   "protein": 11.1,
+   "carbs": 37.6,
+   "fat": 2.8,
+   "nutrientSource": "FAO WAFCT 2019: 01_048",
+   "nutrientName": "Bread, wheat, wholemeal, unfortified",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "baguette",
+   "name": "French bread",
+   "aliases": [
+    "baguette",
+    "ciabatta",
+    "crusty bread"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 272,
+   "protein": 10.8,
+   "carbs": 51.9,
+   "fat": 2.42,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51107010",
+   "nutrientName": "Bread, French or Vienna",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 32,
+    "medium": 64
+   },
+   "piecesSource": "FNDDS 51107010",
+   "includesFat": false
+  },
+  {
+   "id": "bread-roll",
+   "name": "White bread roll",
+   "aliases": [
+    "roll",
+    "bread roll",
+    "bun",
+    "burger bun",
+    "brioche bun"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 279,
+   "protein": 9.77,
+   "carbs": 50.1,
+   "fat": 3.91,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51150000",
+   "nutrientName": "Roll, white, soft",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 28,
+    "large": 52
+   },
+   "piecesSource": "FNDDS 51150000",
+   "includesFat": false
+  },
+  {
+   "id": "naan",
+   "name": "Naan bread",
+   "aliases": [
+    "naan"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 311,
+   "protein": 11.1,
+   "carbs": 50.2,
+   "fat": 7.28,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51108100",
+   "nutrientName": "Bread, naan",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 177
+   },
+   "piecesSource": "FNDDS 51108100",
+   "includesFat": false
+  },
+  {
+   "id": "pitta",
+   "name": "Pitta bread",
+   "aliases": [
+    "pita",
+    "pita bread",
+    "pitta"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 275,
+   "protein": 9.1,
+   "carbs": 55.7,
+   "fat": 1.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51109100",
+   "nutrientName": "Bread, pita",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 28,
+    "medium": 57,
+    "large": 85
+   },
+   "piecesSource": "FNDDS 51109100",
+   "includesFat": false
+  },
+  {
+   "id": "bagel",
+   "name": "Bagel",
+   "aliases": [],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 264,
+   "protein": 10.6,
+   "carbs": 52.4,
+   "fat": 1.32,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51180010",
+   "nutrientName": "Bagel",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 69,
+    "medium": 105,
+    "large": 131
+   },
+   "piecesSource": "FNDDS 51180010",
+   "includesFat": false
+  },
+  {
+   "id": "croissant",
+   "name": "Croissant",
+   "aliases": [],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 406,
+   "protein": 8.2,
+   "carbs": 45.8,
+   "fat": 21,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51166000",
+   "nutrientName": "Croissant",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 42,
+    "medium": 57,
+    "large": 73
+   },
+   "piecesSource": "FNDDS 51166000",
+   "includesFat": true
+  },
+  {
+   "id": "garlic-bread",
+   "name": "Garlic bread",
+   "aliases": [],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 349,
+   "protein": 8.34,
+   "carbs": 41.6,
+   "fat": 16.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 51121025",
+   "nutrientName": "Garlic bread, from fast food / restaurant",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 37,
+    "medium": 74,
+    "large": 111
+   },
+   "piecesSource": "FNDDS 51121025",
+   "includesFat": true
+  },
+  {
+   "id": "pancake",
+   "name": "Pancake",
+   "aliases": [
+    "pancakes"
+   ],
+   "foodType": "bread",
+   "state": "cooked",
+   "kcal": 307,
+   "protein": 7.16,
+   "carbs": 34.1,
+   "fat": 15.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 55100050",
+   "nutrientName": "Pancakes, plain, fast food / restaurant",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 20,
+    "medium": 50,
+    "large": 90
+   },
+   "piecesSource": "FNDDS 55100050",
+   "includesFat": true
+  },
+  {
+   "id": "couscous",
+   "name": "Couscous, cooked",
+   "aliases": [
+    "cooked couscous"
+   ],
+   "foodType": "cereal",
+   "state": "cooked",
+   "kcal": 111,
+   "protein": 3.77,
+   "carbs": 23.1,
+   "fat": 0.16,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56207160",
+   "nutrientName": "Couscous, plain, cooked",
+   "density": 0.676,
+   "densitySource": "FNDDS 56207160: 1 cup, cooked = 160 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "quinoa",
+   "name": "Quinoa, cooked",
+   "aliases": [
+    "cooked quinoa"
+   ],
+   "foodType": "cereal",
+   "state": "cooked",
+   "kcal": 120,
+   "protein": 4.38,
+   "carbs": 21.2,
+   "fat": 1.91,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56204005",
+   "nutrientName": "Quinoa, no added fat",
+   "density": 0.719,
+   "densitySource": "FNDDS 56204005: 1 cup, cooked = 170 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "bulgur",
+   "name": "Bulgur wheat, cooked",
+   "aliases": [
+    "bulgur wheat",
+    "bulgur"
+   ],
+   "foodType": "cereal",
+   "state": "cooked",
+   "kcal": 83,
+   "protein": 3.06,
+   "carbs": 18.5,
+   "fat": 0.24,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56207110",
+   "nutrientName": "Bulgur, no added fat",
+   "density": 0.592,
+   "densitySource": "FNDDS 56207110: 1 cup, cooked = 140 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "porridge-water",
+   "name": "Porridge oats, made with water",
+   "aliases": [
+    "oatmeal",
+    "porridge",
+    "oats"
+   ],
+   "foodType": "cereal",
+   "state": "cooked",
+   "kcal": 64,
+   "protein": 2.21,
+   "carbs": 11.4,
+   "fat": 1.09,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56203056",
+   "nutrientName": "Oatmeal, regular or quick, made with water, no added fat",
+   "density": 1.014,
+   "densitySource": "FNDDS 56203056: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "porridge-milk",
+   "name": "Porridge oats, made with milk",
+   "aliases": [
+    "porridge with milk",
+    "oatmeal with milk"
+   ],
+   "foodType": "cereal",
+   "state": "cooked",
+   "kcal": 116,
+   "protein": 5.56,
+   "carbs": 16.2,
+   "fat": 3.25,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 56203066",
+   "nutrientName": "Oatmeal, regular or quick, made with milk, no added fat",
+   "density": 1.014,
+   "densitySource": "FNDDS 56203066: 1 cup, cooked = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "cornflakes",
+   "name": "Cornflakes, no milk",
+   "aliases": [
+    "corn flakes",
+    "cereal",
+    "breakfast cereal"
+   ],
+   "foodType": "cereal",
+   "state": "ready",
+   "kcal": 365,
+   "protein": 6.4,
+   "carbs": 79.5,
+   "fat": 1.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 57134000",
+   "nutrientName": "Cereal, corn flakes, plain",
+   "density": 0.1,
+   "densitySource": "FAO density v2: Breakfast cereal, type Corn flakes (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "granola",
+   "name": "Granola, no milk",
+   "aliases": [
+    "muesli"
+   ],
+   "foodType": "cereal",
+   "state": "ready",
+   "kcal": 420,
+   "protein": 9.82,
+   "carbs": 67.4,
+   "fat": 13,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 57227000",
+   "nutrientName": "Cereal, granola",
+   "density": 0.465,
+   "densitySource": "FNDDS 57227000: 1 cup = 110 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "jollof-fonio",
+   "name": "Jollof fonio with fish",
+   "aliases": [
+    "fonio jollof"
+   ],
+   "foodType": "cereal",
+   "state": "cooked",
+   "kcal": 143,
+   "protein": 3.3,
+   "carbs": 18.6,
+   "fat": 6,
+   "nutrientSource": "FAO WAFCT 2019: 01_164",
+   "nutrientName": "Jollof fonio (Burkina Faso)*: fonio with fish and vegetables",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "blackeyed-beans",
+   "name": "Black-eyed beans, boiled",
+   "aliases": [
+    "beans",
+    "cowpeas",
+    "black eyed peas",
+    "blackeyed peas",
+    "boiled beans"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 122,
+   "protein": 8.5,
+   "carbs": 18.3,
+   "fat": 0.5,
+   "nutrientSource": "FAO WAFCT 2019: 03_007",
+   "nutrientName": "Cowpea, not soaked, boiled* (without salt), drained",
+   "density": 0.75,
+   "densitySource": "FAO density v2: Cowpeas, dried, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "stewed-blackeyed",
+   "name": "Black-eyed beans, cooked with fat",
+   "aliases": [
+    "ewa",
+    "stewed beans",
+    "ewa agoyin",
+    "beans porridge"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 166,
+   "protein": 7.18,
+   "carbs": 19.3,
+   "fat": 7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41301010",
+   "nutrientName": "Blackeyed peas, from dried",
+   "density": 0.782,
+   "densitySource": "FNDDS 41301010: 1 cup = 185 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "cowpea-fritter",
+   "name": "Fried cowpea pancakes (akara style)",
+   "aliases": [
+    "akara",
+    "kosai",
+    "bean cakes",
+    "acaraje"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 253,
+   "protein": 12.6,
+   "carbs": 27.7,
+   "fat": 8.9,
+   "nutrientSource": "FAO WAFCT 2019: 03_154",
+   "nutrientName": "Boussan touba (Burkina Faso)*: fried cowpea pancakes",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "cowpea-steamed",
+   "name": "Steamed cowpea paste (moin moin style, no oil)",
+   "aliases": [
+    "moin moin",
+    "moi moi"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 146,
+   "protein": 10.1,
+   "carbs": 22.2,
+   "fat": 0.6,
+   "nutrientSource": "FAO WAFCT 2019: 03_152",
+   "nutrientName": "Gonré-1 (Burkina Faso)*: steamed paste of dehulled cowpea and potash",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "baked-beans",
+   "name": "Baked beans",
+   "aliases": [
+    "beans in tomato sauce"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 105,
+   "protein": 4.52,
+   "carbs": 21.6,
+   "fat": 0.89,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41201010",
+   "nutrientName": "Baked beans",
+   "density": 1.099,
+   "densitySource": "FNDDS 41201010: 1 cup = 260 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "kidney-beans",
+   "name": "Kidney beans, cooked",
+   "aliases": [
+    "red kidney beans"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 126,
+   "protein": 8.62,
+   "carbs": 22.7,
+   "fat": 0.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41106020",
+   "nutrientName": "Kidney beans, from dried, no added fat",
+   "density": 0.79,
+   "densitySource": "FAO density v2: Kidney beans, dry, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "chickpeas",
+   "name": "Chickpeas, cooked",
+   "aliases": [
+    "garbanzo beans"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 163,
+   "protein": 8.81,
+   "carbs": 27.3,
+   "fat": 2.58,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41302020",
+   "nutrientName": "Chickpeas, from dried, no added fat",
+   "density": 0.761,
+   "densitySource": "FNDDS 41302020: 1 cup = 180 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "lentils",
+   "name": "Lentils, cooked",
+   "aliases": [
+    "dal",
+    "dhal",
+    "daal"
+   ],
+   "foodType": "beans",
+   "state": "cooked",
+   "kcal": 115,
+   "protein": 8.97,
+   "carbs": 20,
+   "fat": 0.38,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41305000",
+   "nutrientName": "Lentils, from dried, no added fat",
+   "density": 0.85,
+   "densitySource": "FAO density v2: Lentils, green, small, boiled (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "hummus",
+   "name": "Hummus",
+   "aliases": [
+    "houmous"
+   ],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 243,
+   "protein": 7.35,
+   "carbs": 14.9,
+   "fat": 17.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41205070",
+   "nutrientName": "Hummus, plain",
+   "density": 1.014,
+   "densitySource": "FNDDS 41205070: 1 tablespoon = 15 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "tofu",
+   "name": "Tofu",
+   "aliases": [],
+   "foodType": "beans",
+   "state": "ready",
+   "kcal": 61,
+   "protein": 7.17,
+   "carbs": 1.18,
+   "fat": 3.69,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41420010",
+   "nutrientName": "Soybean curd",
+   "density": 1.048,
+   "densitySource": "FNDDS 41420010: 1 cup (1/2\" cubes) = 248 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "chicken-breast",
+   "name": "Chicken breast, grilled, no skin",
+   "aliases": [
+    "grilled chicken breast",
+    "chicken breast",
+    "grilled chicken",
+    "roast chicken breast"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 176,
+   "protein": 29.6,
+   "carbs": 0,
+   "fat": 5.45,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24123301",
+   "nutrientName": "Chicken breast, grilled without sauce, skin not eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 105,
+    "medium": 120,
+    "large": 135
+   },
+   "piecesSource": "FNDDS 24123301",
+   "includesFat": false
+  },
+  {
+   "id": "chicken-thigh",
+   "name": "Chicken thigh, grilled, with skin",
+   "aliases": [
+    "grilled chicken thigh",
+    "chicken thigh",
+    "grilled chicken thigh skin on",
+    "roast chicken thigh"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 243,
+   "protein": 22.6,
+   "carbs": 0,
+   "fat": 16.3,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24154010",
+   "nutrientName": "Chicken thigh, grilled without sauce, skin eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 75,
+    "medium": 80,
+    "large": 105
+   },
+   "piecesSource": "FNDDS 24154010",
+   "includesFat": false
+  },
+  {
+   "id": "chicken-thigh-noskin",
+   "name": "Chicken thigh, grilled, no skin",
+   "aliases": [
+    "skinless chicken thigh",
+    "grilled chicken thigh skinless"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 192,
+   "protein": 24.1,
+   "carbs": 0,
+   "fat": 9.91,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24154011",
+   "nutrientName": "Chicken thigh, grilled without sauce, skin not eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 65,
+    "medium": 70,
+    "large": 90
+   },
+   "piecesSource": "FNDDS 24154011",
+   "includesFat": false
+  },
+  {
+   "id": "fried-chicken-thigh",
+   "name": "Chicken thigh, fried in batter",
+   "aliases": [
+    "fried chicken thigh"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 273,
+   "protein": 19,
+   "carbs": 5.98,
+   "fat": 18.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24157300",
+   "nutrientName": "Chicken thigh, fried, coated, skin / coating eaten, from raw",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 100,
+    "medium": 110,
+    "large": 140
+   },
+   "piecesSource": "FNDDS 24157300",
+   "includesFat": true
+  },
+  {
+   "id": "drumstick",
+   "name": "Chicken drumstick, grilled, with skin",
+   "aliases": [
+    "grilled chicken drumstick",
+    "chicken drumstick",
+    "roast chicken drumstick",
+    "baked chicken drumstick"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 204,
+   "protein": 22.7,
+   "carbs": 0,
+   "fat": 11.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24142500",
+   "nutrientName": "Chicken drumstick, grilled without sauce, skin eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 45,
+    "medium": 60,
+    "large": 80
+   },
+   "piecesSource": "FNDDS 24142500",
+   "includesFat": false
+  },
+  {
+   "id": "fried-drumstick",
+   "name": "Chicken drumstick, fried in batter",
+   "aliases": [
+    "fried chicken drumstick"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 241,
+   "protein": 19.1,
+   "carbs": 5.98,
+   "fat": 15.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24147300",
+   "nutrientName": "Chicken drumstick, fried, coated, skin / coating eaten, from raw",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 65,
+    "medium": 85,
+    "large": 110
+   },
+   "piecesSource": "FNDDS 24147300",
+   "includesFat": true
+  },
+  {
+   "id": "chicken-wing",
+   "name": "Chicken wing, grilled",
+   "aliases": [
+    "grilled chicken wing",
+    "chicken wings",
+    "grilled chicken wings",
+    "roast chicken wings"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 265,
+   "protein": 23.1,
+   "carbs": 0,
+   "fat": 18.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24164000",
+   "nutrientName": "Chicken wing, grilled without sauce",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 22,
+    "medium": 35
+   },
+   "piecesSource": "FNDDS 24164000",
+   "includesFat": false
+  },
+  {
+   "id": "fried-chicken-wing",
+   "name": "Chicken wing, fried in batter",
+   "aliases": [
+    "fried chicken wings"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 289,
+   "protein": 19.4,
+   "carbs": 5.96,
+   "fat": 20.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24167200",
+   "nutrientName": "Chicken wing, fried, coated, from raw",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 22,
+    "medium": 55
+   },
+   "piecesSource": "FNDDS 24167200",
+   "includesFat": true
+  },
+  {
+   "id": "chicken-leg",
+   "name": "Chicken leg quarter, grilled, with skin",
+   "aliases": [
+    "chicken leg",
+    "grilled chicken leg",
+    "roast chicken leg"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 228,
+   "protein": 22.6,
+   "carbs": 0,
+   "fat": 14.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24134100",
+   "nutrientName": "Chicken leg, drumstick and thigh, grilled without sauce, skin eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 120,
+    "medium": 140,
+    "large": 185
+   },
+   "piecesSource": "FNDDS 24134100",
+   "includesFat": false
+  },
+  {
+   "id": "fried-chicken",
+   "name": "Fried chicken, in batter",
+   "aliases": [
+    "southern fried chicken",
+    "fried chicken piece"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 251,
+   "protein": 21.8,
+   "carbs": 7.14,
+   "fat": 15,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24107070",
+   "nutrientName": "Chicken, NS as to part, fried, coated, skin / coating eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 85
+   },
+   "piecesSource": "FNDDS 24107070",
+   "includesFat": true
+  },
+  {
+   "id": "stewed-chicken",
+   "name": "Chicken pieces, stewed, with skin",
+   "aliases": [
+    "stewed chicken",
+    "boiled chicken",
+    "chicken in stew",
+    "chicken"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 196,
+   "protein": 23.6,
+   "carbs": 0,
+   "fat": 10.9,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24103010",
+   "nutrientName": "Chicken, NS as to part, stewed, skin eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 70
+   },
+   "piecesSource": "FNDDS 24103010",
+   "includesFat": false
+  },
+  {
+   "id": "nuggets",
+   "name": "Chicken nuggets",
+   "aliases": [
+    "chicken nuggets"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 307,
+   "protein": 15.9,
+   "carbs": 14.9,
+   "fat": 20.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24198729",
+   "nutrientName": "Chicken nuggets, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 16
+   },
+   "piecesSource": "FNDDS 24198729",
+   "includesFat": true
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey, roasted, no skin",
+   "aliases": [
+    "roast turkey",
+    "turkey"
+   ],
+   "foodType": "poultry",
+   "state": "cooked",
+   "kcal": 151,
+   "protein": 28,
+   "carbs": 0,
+   "fat": 3.76,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 24201320",
+   "nutrientName": "Turkey, light and dark meat, roasted, skin not eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "beef-stewed",
+   "name": "Beef, stewed",
+   "aliases": [
+    "stewed beef",
+    "boiled beef",
+    "beef",
+    "beef pieces",
+    "beef chunks",
+    "assorted meat"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 251,
+   "protein": 28.4,
+   "carbs": 0,
+   "fat": 15.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 21410000",
+   "nutrientName": "Beef, stew meat",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "steak",
+   "name": "Beef steak",
+   "aliases": [
+    "grilled steak",
+    "steak",
+    "sirloin steak"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 229,
+   "protein": 27,
+   "carbs": 0,
+   "fat": 12.9,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 21101000",
+   "nutrientName": "Beef, steak, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 120,
+    "medium": 160,
+    "large": 240
+   },
+   "piecesSource": "FNDDS 21101000",
+   "includesFat": false
+  },
+  {
+   "id": "mince",
+   "name": "Beef mince, cooked",
+   "aliases": [
+    "minced beef",
+    "ground beef",
+    "mince"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 261,
+   "protein": 25.6,
+   "carbs": 0,
+   "fat": 16.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 21500100",
+   "nutrientName": "Beef, ground",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "burger-patty",
+   "name": "Beef burger patty",
+   "aliases": [
+    "beef patty",
+    "burger patty"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 272,
+   "protein": 25.4,
+   "carbs": 0,
+   "fat": 18.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 21500310",
+   "nutrientName": "Beef, ground, patty",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 65,
+    "medium": 85
+   },
+   "piecesSource": "FNDDS 21500310",
+   "includesFat": false
+  },
+  {
+   "id": "goat",
+   "name": "Goat meat, stewed",
+   "aliases": [
+    "goat",
+    "goat meat",
+    "stewed goat"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 202,
+   "protein": 33.6,
+   "carbs": 0,
+   "fat": 7.5,
+   "nutrientSource": "FAO WAFCT 2019: 07_115",
+   "nutrientName": "Goat meat, lean, stewed* (as part of a recipe)",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "goat-grilled",
+   "name": "Goat meat, grilled",
+   "aliases": [
+    "grilled goat",
+    "asun"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 167,
+   "protein": 27.8,
+   "carbs": 0,
+   "fat": 6.2,
+   "nutrientSource": "FAO WAFCT 2019: 07_114",
+   "nutrientName": "Goat meat, lean, grilled* (without salt or fat)",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "lamb",
+   "name": "Lamb, cooked",
+   "aliases": [
+    "lamb",
+    "roast lamb",
+    "lamb chop",
+    "mutton"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 292,
+   "protein": 24.3,
+   "carbs": 0,
+   "fat": 20.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 23000100",
+   "nutrientName": "Lamb, NS as to cut",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "pork",
+   "name": "Pork, roasted",
+   "aliases": [
+    "roast pork",
+    "pork"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 181,
+   "protein": 26.6,
+   "carbs": 0,
+   "fat": 7.49,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 22400100",
+   "nutrientName": "Pork, roast",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 60,
+    "large": 90
+   },
+   "piecesSource": "FNDDS 22400100",
+   "includesFat": false
+  },
+  {
+   "id": "pork-chop",
+   "name": "Pork chop",
+   "aliases": [
+    "grilled pork chop"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 195,
+   "protein": 27,
+   "carbs": 0.01,
+   "fat": 9.17,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 22101010",
+   "nutrientName": "Pork, chop, lean and fat eaten",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 90,
+    "medium": 120,
+    "large": 180
+   },
+   "piecesSource": "FNDDS 22101010",
+   "includesFat": false
+  },
+  {
+   "id": "bacon",
+   "name": "Bacon, cooked",
+   "aliases": [
+    "fried bacon",
+    "grilled bacon",
+    "bacon rashers"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 484,
+   "protein": 37.4,
+   "carbs": 1.9,
+   "fat": 35.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 22600100",
+   "nutrientName": "Bacon, NS as to type of meat, cooked",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 8
+   },
+   "piecesSource": "FNDDS 22600100",
+   "includesFat": true
+  },
+  {
+   "id": "sausage",
+   "name": "Sausage, cooked",
+   "aliases": [
+    "sausages",
+    "grilled sausage",
+    "fried sausage"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 325,
+   "protein": 18.5,
+   "carbs": 1.42,
+   "fat": 27.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 25221400",
+   "nutrientName": "Sausage, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 20,
+    "medium": 35
+   },
+   "piecesSource": "FNDDS 25221400",
+   "includesFat": false
+  },
+  {
+   "id": "tripe",
+   "name": "Beef tripe, stewed",
+   "aliases": [
+    "tripe",
+    "shaki",
+    "cow tripe"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 118,
+   "protein": 16.8,
+   "carbs": 0,
+   "fat": 5.6,
+   "nutrientSource": "FAO WAFCT 2019: 07_092",
+   "nutrientName": "Beef tripe, stewed* (as part of a recipe)",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "liver",
+   "name": "Beef liver, stewed",
+   "aliases": [
+    "liver"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 171,
+   "protein": 25.7,
+   "carbs": 4.5,
+   "fat": 5.6,
+   "nutrientSource": "FAO WAFCT 2019: 07_089",
+   "nutrientName": "Beef liver, stewed* (as part of a recipe)",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "oxtail",
+   "name": "Oxtail",
+   "aliases": [
+    "oxtails",
+    "stewed oxtail"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 257,
+   "protein": 25.9,
+   "carbs": 0,
+   "fat": 16.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 21301000",
+   "nutrientName": "Beef, oxtails",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "meatballs",
+   "name": "Meatballs in sauce",
+   "aliases": [
+    "meatball"
+   ],
+   "foodType": "meat",
+   "state": "cooked",
+   "kcal": 186,
+   "protein": 18,
+   "carbs": 0.15,
+   "fat": 12,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27160100",
+   "nutrientName": "Meatballs, NS as to type of meat, with sauce",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 43
+   },
+   "piecesSource": "FNDDS 27160100",
+   "includesFat": true
+  },
+  {
+   "id": "fish-baked",
+   "name": "Fish, baked or grilled",
+   "aliases": [
+    "grilled fish",
+    "baked fish",
+    "fish fillet",
+    "fish"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 208,
+   "protein": 23,
+   "carbs": 0.01,
+   "fat": 12.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26100120",
+   "nutrientName": "Fish, NS as to type, baked or broiled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 90,
+    "large": 135
+   },
+   "piecesSource": "FNDDS 26100120",
+   "includesFat": true
+  },
+  {
+   "id": "fish-fried",
+   "name": "Fish, fried in batter",
+   "aliases": [
+    "fried fish",
+    "battered fish"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 269,
+   "protein": 16,
+   "carbs": 11.7,
+   "fat": 17.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26100140",
+   "nutrientName": "Fish, NS as to type, fried",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 90,
+    "large": 135
+   },
+   "piecesSource": "FNDDS 26100140",
+   "includesFat": true
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon, grilled",
+   "aliases": [
+    "grilled salmon",
+    "baked salmon",
+    "salmon fillet",
+    "pan fried salmon"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 259,
+   "protein": 25.9,
+   "carbs": 0,
+   "fat": 16.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26137123",
+   "nutrientName": "Fish, salmon, grilled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 140,
+    "large": 210
+   },
+   "piecesSource": "FNDDS 26137123",
+   "includesFat": false
+  },
+  {
+   "id": "cod",
+   "name": "Cod, grilled",
+   "aliases": [
+    "grilled cod",
+    "baked cod",
+    "white fish"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 108,
+   "protein": 19.4,
+   "carbs": 0,
+   "fat": 2.79,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26109123",
+   "nutrientName": "Fish, cod, grilled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 140,
+    "large": 210
+   },
+   "piecesSource": "FNDDS 26109123",
+   "includesFat": false
+  },
+  {
+   "id": "mackerel",
+   "name": "Mackerel, grilled",
+   "aliases": [
+    "grilled mackerel",
+    "titus fish",
+    "stewed mackerel"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 221,
+   "protein": 25.4,
+   "carbs": 0,
+   "fat": 12.3,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26121121",
+   "nutrientName": "Fish, mackerel, grilled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 140,
+    "large": 210
+   },
+   "piecesSource": "FNDDS 26121121",
+   "includesFat": false
+  },
+  {
+   "id": "fried-mackerel",
+   "name": "Mackerel, fried in batter",
+   "aliases": [
+    "fried mackerel"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 284,
+   "protein": 17.2,
+   "carbs": 11.7,
+   "fat": 18.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26121140",
+   "nutrientName": "Fish, mackerel, fried",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 140,
+    "large": 210
+   },
+   "piecesSource": "FNDDS 26121140",
+   "includesFat": true
+  },
+  {
+   "id": "tilapia",
+   "name": "Tilapia, grilled",
+   "aliases": [
+    "grilled tilapia"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 142,
+   "protein": 25.5,
+   "carbs": 0,
+   "fat": 4.42,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26158013",
+   "nutrientName": "Fish, tilapia, grilled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 90,
+    "large": 135
+   },
+   "piecesSource": "FNDDS 26158013",
+   "includesFat": false
+  },
+  {
+   "id": "catfish",
+   "name": "Catfish, grilled",
+   "aliases": [
+    "grilled catfish",
+    "point and kill"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 171,
+   "protein": 19.3,
+   "carbs": 0,
+   "fat": 9.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26107123",
+   "nutrientName": "Fish, catfish, grilled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 90,
+    "large": 135
+   },
+   "piecesSource": "FNDDS 26107123",
+   "includesFat": false
+  },
+  {
+   "id": "tuna",
+   "name": "Tuna, cooked",
+   "aliases": [
+    "tuna steak",
+    "tuna"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 176,
+   "protein": 30.3,
+   "carbs": 0.01,
+   "fat": 5.14,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26153120",
+   "nutrientName": "Fish, tuna, cooked",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "prawns",
+   "name": "Prawns, cooked",
+   "aliases": [
+    "shrimp",
+    "prawns",
+    "boiled shrimp",
+    "grilled prawns"
+   ],
+   "foodType": "fish",
+   "state": "cooked",
+   "kcal": 90,
+   "protein": 17.2,
+   "carbs": 1.15,
+   "fat": 1.28,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 26319130",
+   "nutrientName": "Shrimp, steamed or boiled",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 5,
+    "medium": 10,
+    "large": 20
+   },
+   "piecesSource": "FNDDS 26319130",
+   "includesFat": false
+  },
+  {
+   "id": "boiled-egg",
+   "name": "Boiled egg",
+   "aliases": [
+    "egg",
+    "boiled eggs",
+    "hard boiled egg",
+    "poached egg"
+   ],
+   "foodType": "egg",
+   "state": "cooked",
+   "kcal": 143,
+   "protein": 12.4,
+   "carbs": 0.96,
+   "fat": 9.96,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 31103010",
+   "nutrientName": "Egg, whole, boiled or poached",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 50
+   },
+   "piecesSource": "FNDDS 31103010",
+   "includesFat": false
+  },
+  {
+   "id": "fried-egg",
+   "name": "Fried egg",
+   "aliases": [
+    "fried eggs"
+   ],
+   "foodType": "egg",
+   "state": "cooked",
+   "kcal": 192,
+   "protein": 11.6,
+   "carbs": 0.9,
+   "fat": 15.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 31105030",
+   "nutrientName": "Egg, whole, fried with oil",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 55
+   },
+   "piecesSource": "FNDDS 31105030",
+   "includesFat": true
+  },
+  {
+   "id": "scrambled-egg",
+   "name": "Scrambled egg or omelette",
+   "aliases": [
+    "scrambled eggs",
+    "omelette",
+    "omelet",
+    "fried egg omelette"
+   ],
+   "foodType": "egg",
+   "state": "cooked",
+   "kcal": 192,
+   "protein": 11.6,
+   "carbs": 0.9,
+   "fat": 15.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 32130010",
+   "nutrientName": "Egg omelet or scrambled egg, made with oil",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 55
+   },
+   "piecesSource": "FNDDS 32130010",
+   "includesFat": true
+  },
+  {
+   "id": "milk-whole",
+   "name": "Whole milk",
+   "aliases": [
+    "milk",
+    "full fat milk"
+   ],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 61,
+   "protein": 3.27,
+   "carbs": 4.63,
+   "fat": 3.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 11111000",
+   "nutrientName": "Milk, whole",
+   "density": 1.031,
+   "densitySource": "FAO density v2: Milk, liquid, whole (DK)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "milk-semi",
+   "name": "Semi-skimmed milk",
+   "aliases": [
+    "low fat milk",
+    "skimmed milk"
+   ],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 50,
+   "protein": 3.36,
+   "carbs": 4.9,
+   "fat": 1.9,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 11112110",
+   "nutrientName": "Milk, reduced fat (2%)",
+   "density": 1.034,
+   "densitySource": "FAO density v2: Milk, liquid, partially skimmed (DK)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "yogurt",
+   "name": "Plain yogurt",
+   "aliases": [
+    "yogurt",
+    "yoghurt",
+    "natural yogurt"
+   ],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 78,
+   "protein": 3.82,
+   "carbs": 5.57,
+   "fat": 4.48,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 11411100",
+   "nutrientName": "Yogurt, whole milk, plain",
+   "density": 1.06,
+   "densitySource": "FAO density v2: Yoghurt, plain, unsweetened (FNDDS 4.1)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "greek-yogurt",
+   "name": "Greek yogurt, plain",
+   "aliases": [
+    "greek yoghurt"
+   ],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 94,
+   "protein": 8.78,
+   "carbs": 4.75,
+   "fat": 4.39,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 11411400",
+   "nutrientName": "Yogurt, Greek, whole milk, plain",
+   "density": 1.036,
+   "densitySource": "FNDDS 11411400: 1 cup = 245 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "cheddar",
+   "name": "Cheddar cheese",
+   "aliases": [
+    "cheese",
+    "grated cheese",
+    "cheese slice"
+   ],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 409,
+   "protein": 23.3,
+   "carbs": 2.44,
+   "fat": 34,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 14104100",
+   "nutrientName": "Cheese, Cheddar",
+   "density": 0.478,
+   "densitySource": "FNDDS 14104100: 1 cup, shredded = 113 g",
+   "pieces": {
+    "medium": 21
+   },
+   "piecesSource": "FNDDS 14104100",
+   "includesFat": false
+  },
+  {
+   "id": "mozzarella",
+   "name": "Mozzarella",
+   "aliases": [],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 296,
+   "protein": 23.7,
+   "carbs": 4.44,
+   "fat": 20.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 14107010",
+   "nutrientName": "Cheese, Mozzarella, NFS",
+   "density": 0.478,
+   "densitySource": "FNDDS 14107010: 1 cup, shredded = 113 g",
+   "pieces": {
+    "medium": 21
+   },
+   "piecesSource": "FNDDS 14107010",
+   "includesFat": false
+  },
+  {
+   "id": "feta",
+   "name": "Feta cheese",
+   "aliases": [],
+   "foodType": "dairy",
+   "state": "ready",
+   "kcal": 273,
+   "protein": 19.7,
+   "carbs": 5.58,
+   "fat": 19.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 14104400",
+   "nutrientName": "Cheese, Feta",
+   "density": 0.634,
+   "densitySource": "FNDDS 14104400: 1 cup, crumbled = 150 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "ice-cream",
+   "name": "Vanilla ice cream",
+   "aliases": [
+    "ice cream"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 207,
+   "protein": 3.5,
+   "carbs": 23.6,
+   "fat": 11,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 13110100",
+   "nutrientName": "Ice cream, vanilla",
+   "density": 0.561,
+   "densitySource": "FAO density v2: Ice cream, regular (FNDDS 4.1)",
+   "pieces": {
+    "medium": 120
+   },
+   "piecesSource": "FNDDS 13110100",
+   "includesFat": false
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli, cooked",
+   "aliases": [
+    "boiled broccoli",
+    "steamed broccoli"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 41,
+   "protein": 2.67,
+   "carbs": 6.51,
+   "fat": 0.35,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 72201211",
+   "nutrientName": "Broccoli, fresh, cooked, no added fat",
+   "density": 0.655,
+   "densitySource": "FNDDS 72201211: 1 cup = 155 g",
+   "pieces": {
+    "medium": 10
+   },
+   "piecesSource": "FNDDS 72201211",
+   "includesFat": false
+  },
+  {
+   "id": "carrots",
+   "name": "Carrots, cooked",
+   "aliases": [
+    "carrot",
+    "boiled carrots",
+    "steamed carrots"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 50,
+   "protein": 0.98,
+   "carbs": 10.7,
+   "fat": 0.36,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 73102211",
+   "nutrientName": "Carrots, fresh, cooked, no added fat",
+   "density": 0.655,
+   "densitySource": "FNDDS 73102211: 1 cup = 155 g",
+   "pieces": {
+    "medium": 60
+   },
+   "piecesSource": "FNDDS 73102211",
+   "includesFat": false
+  },
+  {
+   "id": "green-beans",
+   "name": "Green beans, cooked",
+   "aliases": [
+    "boiled green beans",
+    "steamed green beans"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 42,
+   "protein": 2.05,
+   "carbs": 7.7,
+   "fat": 0.29,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75205021",
+   "nutrientName": "Green beans, fresh, cooked, no added fat",
+   "density": 0.53,
+   "densitySource": "FAO density v2: French green beans (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "mixed-veg",
+   "name": "Mixed vegetables, cooked",
+   "aliases": [
+    "mixed vegetables",
+    "steamed vegetables",
+    "vegetables"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 65,
+   "protein": 2.85,
+   "carbs": 13,
+   "fat": 0.15,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75311012",
+   "nutrientName": "Classic mixed vegetables, frozen, cooked, no added fat",
+   "density": 0.761,
+   "densitySource": "FNDDS 75311012: 1 cup = 180 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "peas-carrots",
+   "name": "Peas and carrots, cooked",
+   "aliases": [
+    "peas and carrots"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 58,
+   "protein": 2.97,
+   "carbs": 11.1,
+   "fat": 0.37,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 73111212",
+   "nutrientName": "Peas and carrots, frozen, cooked, no added fat",
+   "density": 0.676,
+   "densitySource": "FNDDS 73111212: 1 cup = 160 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "peas",
+   "name": "Peas, cooked",
+   "aliases": [
+    "green peas",
+    "boiled peas",
+    "garden peas"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 78,
+   "protein": 5.15,
+   "carbs": 14.3,
+   "fat": 0.27,
+   "nutrientSource": "USDA SR Legacy 2018: SR 11313",
+   "nutrientName": "Peas, green, frozen, cooked, boiled, drained, without salt",
+   "density": 0.676,
+   "densitySource": "SR 11313: 0.5 cup = 80 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "sweetcorn",
+   "name": "Sweetcorn, cooked",
+   "aliases": [
+    "corn",
+    "sweet corn",
+    "corn on the cob",
+    "boiled corn"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 96,
+   "protein": 3.41,
+   "carbs": 21,
+   "fat": 1.5,
+   "nutrientSource": "USDA SR Legacy 2018: SR 11168",
+   "nutrientName": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+   "density": 0.73,
+   "densitySource": "FAO density v2: Corn/maize, green, sweet corn, boiled (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach, cooked",
+   "aliases": [
+    "steamed spinach",
+    "boiled spinach"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 33,
+   "protein": 3.41,
+   "carbs": 3.1,
+   "fat": 0.7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 72125211",
+   "nutrientName": "Spinach, fresh, cooked, no added fat",
+   "density": 1.046,
+   "densitySource": "FAO density v2: Spinach, frozen, cooked (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "spinach-oil",
+   "name": "Spinach, cooked with oil",
+   "aliases": [
+    "sauteed spinach",
+    "fried spinach"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 63,
+   "protein": 3.31,
+   "carbs": 3.01,
+   "fat": 4.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 72125217",
+   "nutrientName": "Spinach, fresh, cooked with oil",
+   "density": 0.782,
+   "densitySource": "FNDDS 72125217: 1 cup = 185 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "cabbage",
+   "name": "Cabbage, cooked",
+   "aliases": [
+    "boiled cabbage",
+    "steamed cabbage"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 32,
+   "protein": 1,
+   "carbs": 6.63,
+   "fat": 0.24,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75211020",
+   "nutrientName": "Cabbage, green, cooked, no added fat",
+   "density": 0.634,
+   "densitySource": "FNDDS 75211020: 1 cup = 150 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "kale",
+   "name": "Kale, cooked",
+   "aliases": [
+    "steamed kale"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 46,
+   "protein": 3.13,
+   "carbs": 4.74,
+   "fat": 1.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 72119211",
+   "nutrientName": "Kale, fresh, cooked, no added fat",
+   "density": 0.549,
+   "densitySource": "FNDDS 72119211: 1 cup = 130 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "cauliflower",
+   "name": "Cauliflower, cooked",
+   "aliases": [
+    "steamed cauliflower"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 26,
+   "protein": 1.99,
+   "carbs": 5.16,
+   "fat": 0.29,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75214011",
+   "nutrientName": "Cauliflower, fresh, cooked, no added fat",
+   "density": 0.45,
+   "densitySource": "FAO density v2: Cauliflower, boiled (RC)",
+   "pieces": {
+    "medium": 13
+   },
+   "piecesSource": "FNDDS 75214011",
+   "includesFat": false
+  },
+  {
+   "id": "mushrooms",
+   "name": "Mushrooms, cooked with oil",
+   "aliases": [
+    "fried mushrooms",
+    "mushrooms",
+    "sauteed mushrooms"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 70,
+   "protein": 3.5,
+   "carbs": 5,
+   "fat": 4.05,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75219033",
+   "nutrientName": "Mushrooms, fresh, cooked with oil",
+   "density": 0.676,
+   "densitySource": "FNDDS 75219033: 1 cup = 160 g",
+   "pieces": {
+    "medium": 13
+   },
+   "piecesSource": "FNDDS 75219033",
+   "includesFat": true
+  },
+  {
+   "id": "okra",
+   "name": "Okra, cooked",
+   "aliases": [
+    "boiled okra"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 35,
+   "protein": 2.07,
+   "carbs": 7.99,
+   "fat": 0.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75220011",
+   "nutrientName": "Okra, fresh, cooked, no added fat",
+   "density": 0.676,
+   "densitySource": "FNDDS 75220011: 1 cup = 160 g",
+   "pieces": {
+    "medium": 10
+   },
+   "piecesSource": "FNDDS 75220011",
+   "includesFat": false
+  },
+  {
+   "id": "aubergine",
+   "name": "Aubergine, cooked with fat",
+   "aliases": [
+    "eggplant",
+    "fried aubergine",
+    "fried eggplant"
+   ],
+   "foodType": "vegetables",
+   "state": "cooked",
+   "kcal": 51,
+   "protein": 1.03,
+   "carbs": 6.13,
+   "fat": 2.92,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75217020",
+   "nutrientName": "Eggplant, cooked, fat added",
+   "density": 0.423,
+   "densitySource": "FNDDS 75217020: 1 cup = 100 g",
+   "pieces": {
+    "medium": 55
+   },
+   "piecesSource": "FNDDS 75217020",
+   "includesFat": true
+  },
+  {
+   "id": "tomatoes",
+   "name": "Tomatoes, raw",
+   "aliases": [
+    "tomato",
+    "sliced tomato",
+    "sliced tomatoes",
+    "cherry tomatoes"
+   ],
+   "foodType": "salad",
+   "state": "raw",
+   "kcal": 20,
+   "protein": 0.82,
+   "carbs": 4.04,
+   "fat": 0.31,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 74101000",
+   "nutrientName": "Tomatoes, raw",
+   "density": 0.761,
+   "densitySource": "FNDDS 74101000: 1 cup = 180 g",
+   "pieces": {
+    "small": 17,
+    "medium": 20,
+    "large": 125
+   },
+   "piecesSource": "FNDDS 74101000",
+   "includesFat": false
+  },
+  {
+   "id": "cucumber",
+   "name": "Cucumber, raw",
+   "aliases": [
+    "cucumber slices",
+    "sliced cucumber"
+   ],
+   "foodType": "salad",
+   "state": "raw",
+   "kcal": 16,
+   "protein": 0.62,
+   "carbs": 2.95,
+   "fat": 0.18,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75111000",
+   "nutrientName": "Cucumber, raw",
+   "density": 0.507,
+   "densitySource": "FNDDS 75111000: 1 cup = 120 g",
+   "pieces": {
+    "medium": 10
+   },
+   "piecesSource": "FNDDS 75111000",
+   "includesFat": false
+  },
+  {
+   "id": "lettuce",
+   "name": "Lettuce, raw",
+   "aliases": [
+    "salad leaves",
+    "green salad",
+    "salad greens"
+   ],
+   "foodType": "salad",
+   "state": "raw",
+   "kcal": 20,
+   "protein": 0.92,
+   "carbs": 3.69,
+   "fat": 0.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75113000",
+   "nutrientName": "Lettuce, raw",
+   "density": 0.06,
+   "densitySource": "FAO density v2: Salad, green, leaves, raw (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "mixed-salad",
+   "name": "Mixed salad, no dressing",
+   "aliases": [
+    "side salad",
+    "garden salad",
+    "salad",
+    "mixed salad"
+   ],
+   "foodType": "salad",
+   "state": "raw",
+   "kcal": 24,
+   "protein": 1.07,
+   "carbs": 4.58,
+   "fat": 0.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75143000",
+   "nutrientName": "Lettuce, salad with assorted vegetables including tomatoes and/or carrots, no dressing",
+   "density": 0.309,
+   "densitySource": "FNDDS 75143000: 1 cup = 73 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "onions",
+   "name": "Onions, raw",
+   "aliases": [
+    "onion",
+    "sliced onion",
+    "red onion"
+   ],
+   "foodType": "salad",
+   "state": "raw",
+   "kcal": 38,
+   "protein": 0.86,
+   "carbs": 8.46,
+   "fat": 0.08,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75117020",
+   "nutrientName": "Onions, raw",
+   "density": 0.55,
+   "densitySource": "FAO density v2: Onions, raw, cubed (RC)",
+   "pieces": {
+    "medium": 15
+   },
+   "piecesSource": "FNDDS 75117020",
+   "includesFat": false
+  },
+  {
+   "id": "peppers",
+   "name": "Sweet pepper, raw",
+   "aliases": [
+    "bell pepper",
+    "peppers"
+   ],
+   "foodType": "salad",
+   "state": "raw",
+   "kcal": 27,
+   "protein": 0.81,
+   "carbs": 5.72,
+   "fat": 0.12,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75122000",
+   "nutrientName": "Peppers, raw, NFS",
+   "density": 0.51,
+   "densitySource": "FAO density v2: Sweet pepper, raw, cubes (RC)",
+   "pieces": {
+    "medium": 10
+   },
+   "piecesSource": "FNDDS 75122000",
+   "includesFat": false
+  },
+  {
+   "id": "coleslaw",
+   "name": "Coleslaw",
+   "aliases": [],
+   "foodType": "salad",
+   "state": "ready",
+   "kcal": 117,
+   "protein": 0.94,
+   "carbs": 10.4,
+   "fat": 7.98,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 75141000",
+   "nutrientName": "Coleslaw",
+   "density": 0.93,
+   "densitySource": "FNDDS 75141000: 1 cup = 220 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "potato-salad",
+   "name": "Potato salad with mayonnaise",
+   "aliases": [
+    "potato salad"
+   ],
+   "foodType": "salad",
+   "state": "ready",
+   "kcal": 168,
+   "protein": 1.51,
+   "carbs": 15.8,
+   "fat": 11.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71603010",
+   "nutrientName": "Potato salad, made with mayonnaise",
+   "density": 1.162,
+   "densitySource": "FNDDS 71603010: 1 cup = 275 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "avocado",
+   "name": "Avocado",
+   "aliases": [
+    "avocado slices",
+    "sliced avocado"
+   ],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 160,
+   "protein": 2,
+   "carbs": 8.53,
+   "fat": 14.7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63105010",
+   "nutrientName": "Avocado, raw",
+   "density": 0.634,
+   "densitySource": "FNDDS 63105010: 1 cup = 150 g",
+   "pieces": {
+    "medium": 15,
+    "large": 150
+   },
+   "piecesSource": "FNDDS 63105010",
+   "includesFat": false
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 61,
+   "protein": 0.17,
+   "carbs": 14.8,
+   "fat": 0.15,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63101000",
+   "nutrientName": "Apple, raw",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 165,
+    "medium": 200
+   },
+   "piecesSource": "FNDDS 63101000",
+   "includesFat": false
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 97,
+   "protein": 0.74,
+   "carbs": 22.7,
+   "fat": 0.28,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63107010",
+   "nutrientName": "Banana, raw",
+   "density": 0.634,
+   "densitySource": "FNDDS 63107010: 1 cup = 150 g",
+   "pieces": {
+    "medium": 126
+   },
+   "piecesSource": "FNDDS 63107010",
+   "includesFat": false
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 50,
+   "protein": 0.92,
+   "carbs": 11.8,
+   "fat": 0.14,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 61119010",
+   "nutrientName": "Orange, raw",
+   "density": 0.761,
+   "densitySource": "FNDDS 61119010: 1 cup = 180 g",
+   "pieces": {
+    "medium": 154
+   },
+   "piecesSource": "FNDDS 61119010",
+   "includesFat": false
+  },
+  {
+   "id": "grapes",
+   "name": "Grapes",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 83,
+   "protein": 0.9,
+   "carbs": 19.4,
+   "fat": 0.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63123000",
+   "nutrientName": "Grapes, raw",
+   "density": 0.634,
+   "densitySource": "FNDDS 63123000: 1 cup = 150 g",
+   "pieces": {
+    "medium": 7
+   },
+   "piecesSource": "FNDDS 63123000",
+   "includesFat": false
+  },
+  {
+   "id": "strawberries",
+   "name": "Strawberries",
+   "aliases": [
+    "strawberry"
+   ],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 36,
+   "protein": 0.64,
+   "carbs": 7.96,
+   "fat": 0.22,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63223020",
+   "nutrientName": "Strawberries, raw",
+   "density": 0.634,
+   "densitySource": "FNDDS 63223020: 1 cup = 150 g",
+   "pieces": {
+    "medium": 18
+   },
+   "piecesSource": "FNDDS 63223020",
+   "includesFat": false
+  },
+  {
+   "id": "blueberries",
+   "name": "Blueberries",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 64,
+   "protein": 0.7,
+   "carbs": 14.6,
+   "fat": 0.31,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63203010",
+   "nutrientName": "Blueberries, raw",
+   "density": 0.634,
+   "densitySource": "FNDDS 63203010: 1 cup = 150 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "aliases": [
+    "mango slices"
+   ],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 60,
+   "protein": 0.82,
+   "carbs": 15,
+   "fat": 0.38,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63129010",
+   "nutrientName": "Mango, raw",
+   "density": 0.697,
+   "densitySource": "FNDDS 63129010: 1 cup = 165 g",
+   "pieces": {
+    "small": 25,
+    "large": 210
+   },
+   "piecesSource": "FNDDS 63129010",
+   "includesFat": false
+  },
+  {
+   "id": "pineapple",
+   "name": "Pineapple",
+   "aliases": [
+    "pineapple chunks"
+   ],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 60,
+   "protein": 0.46,
+   "carbs": 14.1,
+   "fat": 0.21,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63141010",
+   "nutrientName": "Pineapple, raw",
+   "density": 0.697,
+   "densitySource": "FNDDS 63141010: 1 cup = 165 g",
+   "pieces": {
+    "small": 15,
+    "medium": 56
+   },
+   "piecesSource": "FNDDS 63141010",
+   "includesFat": false
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 30,
+   "protein": 0.61,
+   "carbs": 7.55,
+   "fat": 0.15,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63149010",
+   "nutrientName": "Watermelon, raw",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 15,
+    "large": 325
+   },
+   "piecesSource": "FNDDS 63149010",
+   "includesFat": false
+  },
+  {
+   "id": "pear",
+   "name": "Pear",
+   "aliases": [],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 59,
+   "protein": 0.37,
+   "carbs": 15.2,
+   "fat": 0.15,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63137010",
+   "nutrientName": "Pear, raw",
+   "density": 0.528,
+   "densitySource": "FNDDS 63137010: 1 cup = 125 g",
+   "pieces": {
+    "medium": 180
+   },
+   "piecesSource": "FNDDS 63137010",
+   "includesFat": false
+  },
+  {
+   "id": "fruit-salad",
+   "name": "Fruit salad",
+   "aliases": [
+    "mixed fruit"
+   ],
+   "foodType": "fruit",
+   "state": "raw",
+   "kcal": 56,
+   "protein": 0.71,
+   "carbs": 13.5,
+   "fat": 0.19,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63311050",
+   "nutrientName": "Fruit salad, fresh or raw, including citrus fruits, no dressing",
+   "density": 0.634,
+   "densitySource": "FNDDS 63311050: 1 cup = 150 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "okra-soup",
+   "name": "Okra soup with fish and palm oil",
+   "aliases": [
+    "okra soup",
+    "okro soup",
+    "draw soup",
+    "ila"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 74,
+   "protein": 3.4,
+   "carbs": 2.6,
+   "fat": 5.2,
+   "nutrientSource": "FAO WAFCT 2019: 14_019",
+   "nutrientName": "Maân mâass zéindo (Burkina Faso)*: fresh okra sauce with fish, vegetables, red palm oil and fermented African locust beans",
+   "density": 1.05,
+   "densitySource": "FAO density v2: Soup, mixed (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "groundnut-soup",
+   "name": "Groundnut soup with fish",
+   "aliases": [
+    "groundnut stew",
+    "peanut soup",
+    "peanut stew",
+    "maafe",
+    "mafe",
+    "groundnut sauce"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 166,
+   "protein": 6.6,
+   "carbs": 5.3,
+   "fat": 12.5,
+   "nutrientSource": "FAO WAFCT 2019: 14_008",
+   "nutrientName": "Groundnut sauce with fish and vegetables (Burkina Faso)*",
+   "density": 1.05,
+   "densitySource": "FAO density v2: Soup, mixed (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "palm-oil-stew",
+   "name": "Red palm oil stew with fish",
+   "aliases": [
+    "palm oil stew",
+    "banga"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 127,
+   "protein": 5.7,
+   "carbs": 3.8,
+   "fat": 9.5,
+   "nutrientSource": "FAO WAFCT 2019: 14_005",
+   "nutrientName": "Téi kam zéédo (Burkina Faso)*: red palm oil sauce with fish and vegetables",
+   "density": 0.86,
+   "densitySource": "FAO density v2: Stew, vegetable + meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "palm-nut-soup",
+   "name": "Palm nut soup with okra and fish",
+   "aliases": [
+    "palm nut soup",
+    "banga soup",
+    "ofe akwu"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 96,
+   "protein": 2.7,
+   "carbs": 2.8,
+   "fat": 8,
+   "nutrientSource": "FAO WAFCT 2019: 14_024",
+   "nutrientName": "Téi né maane zéindo (Burkina Faso)*: oil palm fruit sauce with okra powder, fish and vegetables",
+   "density": 1.05,
+   "densitySource": "FAO density v2: Soup, mixed (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "tomato-stew-lamb",
+   "name": "Tomato stew with lamb",
+   "aliases": [
+    "tomato stew",
+    "red stew",
+    "nigerian stew",
+    "stew",
+    "obe ata",
+    "ata dindin"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 188,
+   "protein": 5.9,
+   "carbs": 4.4,
+   "fat": 15.9,
+   "nutrientSource": "FAO WAFCT 2019: 14_002",
+   "nutrientName": "Pésgo né tomate zéindo (Burkina Faso)*: sauce with lamb, tomato and vegetables",
+   "density": 0.86,
+   "densitySource": "FAO density v2: Stew, vegetable + meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "tomato-stew-fish",
+   "name": "Tomato stew with fish",
+   "aliases": [
+    "fish stew"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 195,
+   "protein": 7.2,
+   "carbs": 4.2,
+   "fat": 16.2,
+   "nutrientSource": "FAO WAFCT 2019: 14_003",
+   "nutrientName": "Éindo tomate ne ziim zéindo (Burkina Faso)*: sauce with fish, tomato and fermented African locust beans",
+   "density": 0.86,
+   "densitySource": "FAO density v2: Stew, vegetable + meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "spinach-stew",
+   "name": "Spinach stew with fish",
+   "aliases": [
+    "efo riro",
+    "spinach stew",
+    "vegetable soup with fish",
+    "efo"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 168,
+   "protein": 6.7,
+   "carbs": 3.5,
+   "fat": 13.6,
+   "nutrientSource": "FAO WAFCT 2019: 14_004",
+   "nutrientName": "Epinard zéédo (Burkina Faso)*: spinach sauce with fish and vegetables",
+   "density": 0.86,
+   "densitySource": "FAO density v2: Stew, vegetable + meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "cassava-leaf-stew",
+   "name": "Cassava leaf stew with fish and palm oil",
+   "aliases": [
+    "cassava leaves",
+    "cassava leaf soup",
+    "saka saka"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 264,
+   "protein": 6.4,
+   "carbs": 4.6,
+   "fat": 23.7,
+   "nutrientSource": "FAO WAFCT 2019: 14_025",
+   "nutrientName": "Banakou vand zéédo (Burkina Faso)*: cassava leaf sauce with fish, vegetables and red palm oil",
+   "density": 0.86,
+   "densitySource": "FAO density v2: Stew, vegetable + meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "jute-soup",
+   "name": "Jute leaf soup with fish and palm oil",
+   "aliases": [
+    "ewedu",
+    "jute mallow soup"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 75,
+   "protein": 3.1,
+   "carbs": 2.5,
+   "fat": 5.5,
+   "nutrientSource": "FAO WAFCT 2019: 14_016",
+   "nutrientName": "Blouvank zéédo (Burkina Faso)*: jute mallow leaf sauce with fish, vegetables and red palm oil",
+   "density": 1.05,
+   "densitySource": "FAO density v2: Soup, mixed (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "yassa",
+   "name": "Yassa with lamb",
+   "aliases": [
+    "yassa",
+    "chicken yassa"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 226,
+   "protein": 4.3,
+   "carbs": 5.1,
+   "fat": 20.5,
+   "nutrientSource": "FAO WAFCT 2019: 14_010",
+   "nutrientName": "Yassa sauce with lamb, onion and mustard (Burkina Faso)*",
+   "density": 0.86,
+   "densitySource": "FAO density v2: Stew, vegetable + meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "yam-pottage",
+   "name": "Yam and vegetable stew",
+   "aliases": [
+    "yam porridge",
+    "asaro",
+    "yam pottage"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 149,
+   "protein": 1.8,
+   "carbs": 16.5,
+   "fat": 7.6,
+   "nutrientSource": "FAO WAFCT 2019: 02_086",
+   "nutrientName": "Cou nin zindo (Burkina Faso)*: yam and vegetable stew",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "beef-stew",
+   "name": "Beef stew",
+   "aliases": [
+    "irish stew",
+    "beef casserole"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 107,
+   "protein": 8.76,
+   "carbs": 6.29,
+   "fat": 5.07,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27311410",
+   "nutrientName": "Stew, beef",
+   "density": 1.12,
+   "densitySource": "FAO density v2: Stew, meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "chicken-stew",
+   "name": "Chicken stew",
+   "aliases": [
+    "chicken casserole"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 84,
+   "protein": 9.24,
+   "carbs": 6.29,
+   "fat": 2.34,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27341520",
+   "nutrientName": "Stew, chicken",
+   "density": 1.12,
+   "densitySource": "FAO density v2: Stew, meat (KEN)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "chicken-curry",
+   "name": "Chicken curry",
+   "aliases": [
+    "curry",
+    "chicken tikka masala"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 107,
+   "protein": 6.48,
+   "carbs": 6.54,
+   "fat": 6.48,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27146150",
+   "nutrientName": "Chicken curry",
+   "density": 1.014,
+   "densitySource": "FNDDS 27146150: 1 cup = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "beef-curry",
+   "name": "Beef curry",
+   "aliases": [],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 113,
+   "protein": 7.57,
+   "carbs": 6.53,
+   "fat": 6.57,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27116100",
+   "nutrientName": "Beef curry",
+   "density": 1.014,
+   "densitySource": "FNDDS 27116100: 1 cup = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "chicken-soup",
+   "name": "Chicken soup",
+   "aliases": [
+    "chicken pepper soup",
+    "pepper soup"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 40,
+   "protein": 3.44,
+   "carbs": 4.04,
+   "fat": 1.14,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 28340660",
+   "nutrientName": "Soup, chicken",
+   "density": 1.036,
+   "densitySource": "FNDDS 28340660: 1 cup = 245 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "bean-soup",
+   "name": "Bean soup",
+   "aliases": [
+    "lentil soup"
+   ],
+   "foodType": "soup_stew",
+   "state": "cooked",
+   "kcal": 67,
+   "protein": 3.76,
+   "carbs": 11.6,
+   "fat": 0.76,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41601010",
+   "nutrientName": "Soup, bean",
+   "density": 1.054,
+   "densitySource": "FAO density v2: Bean soup (S&W)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "gravy",
+   "name": "Gravy",
+   "aliases": [
+    "beef gravy",
+    "brown gravy"
+   ],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 53,
+   "protein": 3.75,
+   "carbs": 4.81,
+   "fat": 2.36,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 28520010",
+   "nutrientName": "Gravy, NFS",
+   "density": 1.014,
+   "densitySource": "FNDDS 28520010: 1 cup = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "ketchup",
+   "name": "Ketchup",
+   "aliases": [
+    "tomato ketchup",
+    "red sauce"
+   ],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 109,
+   "protein": 1.08,
+   "carbs": 27.1,
+   "fat": 0.32,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 74401010",
+   "nutrientName": "Ketchup",
+   "density": 1.15,
+   "densitySource": "FNDDS 74401010: 1 tablespoon = 17 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "mayo",
+   "name": "Mayonnaise",
+   "aliases": [
+    "mayo"
+   ],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 680,
+   "protein": 0.96,
+   "carbs": 0.57,
+   "fat": 74.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 83107000",
+   "nutrientName": "Mayonnaise, regular",
+   "density": 0.93,
+   "densitySource": "FNDDS 83107000: 1 cup = 220 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "salsa",
+   "name": "Salsa",
+   "aliases": [
+    "tomato salsa"
+   ],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 34,
+   "protein": 1.44,
+   "carbs": 6.74,
+   "fat": 0.19,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 74402100",
+   "nutrientName": "Salsa, NFS",
+   "density": 1.082,
+   "densitySource": "FNDDS 74402100: 1 cup = 256 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "soy-sauce",
+   "name": "Soy sauce",
+   "aliases": [],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 53,
+   "protein": 8.14,
+   "carbs": 4.93,
+   "fat": 0.57,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 41420300",
+   "nutrientName": "Soy sauce",
+   "density": 1.12,
+   "densitySource": "FAO density v2: Sauce, soy (FNDDS 4.1)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "bolognese-sauce",
+   "name": "Tomato and meat pasta sauce",
+   "aliases": [
+    "bolognese",
+    "bolognese sauce",
+    "meat sauce"
+   ],
+   "foodType": "sauce",
+   "state": "cooked",
+   "kcal": 90,
+   "protein": 5.94,
+   "carbs": 6.54,
+   "fat": 4.36,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27162040",
+   "nutrientName": "Spaghetti sauce with meat",
+   "density": 1.099,
+   "densitySource": "FNDDS 27162040: 1 cup = 260 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "cheese-sauce",
+   "name": "Cheese sauce",
+   "aliases": [],
+   "foodType": "sauce",
+   "state": "cooked",
+   "kcal": 163,
+   "protein": 3.14,
+   "carbs": 7.86,
+   "fat": 13.3,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 14650100",
+   "nutrientName": "Cheese sauce",
+   "density": 1.082,
+   "densitySource": "FNDDS 14650100: 1 tablespoon = 16 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "white-sauce",
+   "name": "White sauce",
+   "aliases": [
+    "bechamel",
+    "creamy sauce"
+   ],
+   "foodType": "sauce",
+   "state": "cooked",
+   "kcal": 144,
+   "protein": 3.84,
+   "carbs": 9.21,
+   "fat": 10.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 13411000",
+   "nutrientName": "White sauce or gravy",
+   "density": 1.014,
+   "densitySource": "FNDDS 13411000: 1 cup = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "guacamole",
+   "name": "Guacamole",
+   "aliases": [],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 155,
+   "protein": 1.95,
+   "carbs": 8.45,
+   "fat": 14.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 63409010",
+   "nutrientName": "Guacamole, NFS",
+   "density": 1.014,
+   "densitySource": "FNDDS 63409010: 1 tablespoon = 15 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "veg-oil",
+   "name": "Vegetable oil",
+   "aliases": [
+    "oil",
+    "cooking oil",
+    "sunflower oil",
+    "oil dressing"
+   ],
+   "foodType": "oil_fat",
+   "state": "ready",
+   "kcal": 900,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 100,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 82101000",
+   "nutrientName": "Vegetable oil, NFS",
+   "density": 0.927,
+   "densitySource": "FAO density v2: Oil, vegetable, soya (TB)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "olive-oil",
+   "name": "Olive oil",
+   "aliases": [],
+   "foodType": "oil_fat",
+   "state": "ready",
+   "kcal": 900,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 100,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 82104000",
+   "nutrientName": "Olive oil",
+   "density": 0.918,
+   "densitySource": "FAO density v2: Oil, vegetable, olive (TB)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "palm-oil",
+   "name": "Red palm oil",
+   "aliases": [
+    "palm oil"
+   ],
+   "foodType": "oil_fat",
+   "state": "ready",
+   "kcal": 898,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 99.8,
+   "nutrientSource": "FAO WAFCT 2019: 11_004",
+   "nutrientName": "Palm oil, red",
+   "density": 0.915,
+   "densitySource": "FAO density v2: Oil, vegetable, palm (TB)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "butter",
+   "name": "Butter",
+   "aliases": [
+    "melted butter"
+   ],
+   "foodType": "oil_fat",
+   "state": "ready",
+   "kcal": 743,
+   "protein": 0.85,
+   "carbs": 0.06,
+   "fat": 82.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 81100500",
+   "nutrientName": "Butter, NFS",
+   "density": 0.911,
+   "densitySource": "FAO density v2: Butter (TB)",
+   "pieces": {
+    "medium": 7
+   },
+   "piecesSource": "FNDDS 81100500",
+   "includesFat": false
+  },
+  {
+   "id": "coconut-milk",
+   "name": "Coconut milk, for cooking",
+   "aliases": [],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 230,
+   "protein": 2.29,
+   "carbs": 5.54,
+   "fat": 23.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 42401010",
+   "nutrientName": "Coconut milk, used in cooking",
+   "density": 1.014,
+   "densitySource": "FNDDS 42401010: 1 fl oz = 30 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "aliases": [
+    "still water",
+    "glass of water",
+    "sparkling water"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 0,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 94000010",
+   "nutrientName": "Water, NFS",
+   "density": 0.998,
+   "densitySource": "FAO density v2: Water, liquid, 20 °C (TB)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "cola",
+   "name": "Cola / fizzy drink",
+   "aliases": [
+    "coke",
+    "coca cola",
+    "cola",
+    "pepsi",
+    "fanta",
+    "sprite",
+    "soft drink",
+    "soda"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 40,
+   "protein": 0,
+   "carbs": 9.9,
+   "fat": 0.1,
+   "nutrientSource": "FAO WAFCT 2019: 12_024",
+   "nutrientName": "Carbonated drink (e.g. Coca-Cola, Sprite)",
+   "density": 1.029,
+   "densitySource": "FAO density v2: Orange soda (sweetened with sugar) (S&W)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "orange-juice",
+   "name": "Orange juice",
+   "aliases": [],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 47,
+   "protein": 0.77,
+   "carbs": 10.2,
+   "fat": 0.34,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 61210000",
+   "nutrientName": "Orange juice, 100%, NFS",
+   "density": 1.038,
+   "densitySource": "FAO density v2: Orange juice (S&W)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "apple-juice",
+   "name": "Apple juice",
+   "aliases": [
+    "juice",
+    "fruit juice"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 48,
+   "protein": 0.09,
+   "carbs": 11.3,
+   "fat": 0.25,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 64104010",
+   "nutrientName": "Apple juice, 100%",
+   "density": 1.043,
+   "densitySource": "FAO density v2: Apple juice, canned or bottled, unsweetened, without added ascorbic acid (USDA)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "smoothie",
+   "name": "Fruit smoothie",
+   "aliases": [
+    "smoothie"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 66,
+   "protein": 2.32,
+   "carbs": 12,
+   "fat": 1.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 11553100",
+   "nutrientName": "Fruit smoothie, NFS",
+   "density": 0.913,
+   "densitySource": "FNDDS 11553100: 1 cup = 216 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "tea",
+   "name": "Tea, no milk or sugar",
+   "aliases": [
+    "tea",
+    "black tea",
+    "green tea"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 1,
+   "protein": 0,
+   "carbs": 0.3,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 92302000",
+   "nutrientName": "Tea, hot, leaf, black",
+   "density": 1,
+   "densitySource": "FAO density v2: Tea, liquid (FNDDS 4.1)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "coffee",
+   "name": "Coffee, no milk or sugar",
+   "aliases": [
+    "coffee",
+    "black coffee",
+    "americano"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 1,
+   "protein": 0.12,
+   "carbs": 0,
+   "fat": 0.02,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 92101000",
+   "nutrientName": "Coffee, brewed",
+   "density": 1,
+   "densitySource": "FAO density v2: Coffee, brewed (FNDDS 4.1)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "latte",
+   "name": "Latte",
+   "aliases": [
+    "flat white",
+    "white coffee"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 43,
+   "protein": 2.81,
+   "carbs": 4.35,
+   "fat": 1.61,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 92101900",
+   "nutrientName": "Coffee, Latte",
+   "density": 1.014,
+   "densitySource": "FNDDS 92101900: 1 cup (8 fl oz) = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "cappuccino",
+   "name": "Cappuccino",
+   "aliases": [],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 27,
+   "protein": 1.71,
+   "carbs": 2.75,
+   "fat": 0.99,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 92161000",
+   "nutrientName": "Coffee, Cappuccino",
+   "density": 1.014,
+   "densitySource": "FNDDS 92161000: 1 cup (8 fl oz) = 240 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "hot-chocolate",
+   "name": "Hot chocolate",
+   "aliases": [
+    "cocoa"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 72,
+   "protein": 1.82,
+   "carbs": 13.9,
+   "fat": 1.04,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 11512005",
+   "nutrientName": "Hot chocolate / cocoa, NFS",
+   "density": 1.048,
+   "densitySource": "FNDDS 11512005: 1 cup = 248 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "beer",
+   "name": "Beer",
+   "aliases": [
+    "lager",
+    "stout",
+    "guinness"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 43,
+   "protein": 0.46,
+   "carbs": 3.55,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 93101000",
+   "nutrientName": "Beer",
+   "density": 1.014,
+   "densitySource": "FNDDS 93101000: 1 fl oz = 30 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "red-wine",
+   "name": "Red wine",
+   "aliases": [
+    "wine"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 85,
+   "protein": 0.07,
+   "carbs": 2.61,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 93401010",
+   "nutrientName": "Wine, red",
+   "density": 0.992,
+   "densitySource": "FAO density v2: Wine, table, red (USDA)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "white-wine",
+   "name": "White wine",
+   "aliases": [
+    "prosecco"
+   ],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 82,
+   "protein": 0.07,
+   "carbs": 2.6,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 93401020",
+   "nutrientName": "Wine, white",
+   "density": 0.993,
+   "densitySource": "FAO density v2: Wine, table, white (USDA)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "palm-wine",
+   "name": "Palm wine",
+   "aliases": [],
+   "foodType": "drink",
+   "state": "ready",
+   "kcal": 34,
+   "protein": 0.4,
+   "carbs": 2.5,
+   "fat": 0.1,
+   "nutrientSource": "FAO WAFCT 2019: 12_006",
+   "nutrientName": "Palm wine (ca. 3.8% v/v alcohol)",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "milk-chocolate",
+   "name": "Milk chocolate",
+   "aliases": [
+    "chocolate",
+    "chocolate bar",
+    "milk chocolate bar",
+    "galaxy",
+    "dairy milk",
+    "galaxy chocolate"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 532,
+   "protein": 4.4,
+   "carbs": 55.1,
+   "fat": 31.1,
+   "nutrientSource": "FAO WAFCT 2019: 13_021",
+   "nutrientName": "Sweets, chocolate, milk",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 10,
+    "medium": 15
+   },
+   "piecesSource": "borrowed from Dark chocolate candy, FNDDS 91705300",
+   "includesFat": false
+  },
+  {
+   "id": "dark-chocolate",
+   "name": "Dark chocolate",
+   "aliases": [],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 550,
+   "protein": 5.09,
+   "carbs": 60,
+   "fat": 32.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91705300",
+   "nutrientName": "Dark chocolate candy",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 10,
+    "medium": 15
+   },
+   "piecesSource": "FNDDS 91705300",
+   "includesFat": false
+  },
+  {
+   "id": "white-chocolate",
+   "name": "White chocolate",
+   "aliases": [],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 539,
+   "protein": 5.87,
+   "carbs": 59.2,
+   "fat": 32.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91705400",
+   "nutrientName": "White chocolate candy",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 15
+   },
+   "piecesSource": "FNDDS 91705400",
+   "includesFat": false
+  },
+  {
+   "id": "caramel",
+   "name": "Caramel sweets",
+   "aliases": [
+    "toffee",
+    "toffees"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 384,
+   "protein": 3.1,
+   "carbs": 82.4,
+   "fat": 5.7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91723030",
+   "nutrientName": "Candy, caramel",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 5
+   },
+   "piecesSource": "FNDDS 91723030",
+   "includesFat": false
+  },
+  {
+   "id": "gummy",
+   "name": "Gummy sweets",
+   "aliases": [
+    "haribo",
+    "jelly sweets",
+    "gummies"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 396,
+   "protein": 0,
+   "carbs": 98.9,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91745010",
+   "nutrientName": "Candy, gummy",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 2
+   },
+   "piecesSource": "FNDDS 91745010",
+   "includesFat": false
+  },
+  {
+   "id": "hard-sweets",
+   "name": "Boiled sweets",
+   "aliases": [
+    "hard candy",
+    "lollipop"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 394,
+   "protein": 0,
+   "carbs": 98,
+   "fat": 0.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91745025",
+   "nutrientName": "Candy, hard",
+   "density": null,
+   "densitySource": null,
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "marshmallow",
+   "name": "Marshmallows",
+   "aliases": [
+    "marshmallow"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 318,
+   "protein": 1.8,
+   "carbs": 81.3,
+   "fat": 0.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91723000",
+   "nutrientName": "Candy, marshmallow",
+   "density": 0.169,
+   "densitySource": "FNDDS 91723000: 1 cup = 40 g",
+   "pieces": {
+    "small": 1,
+    "medium": 8
+   },
+   "piecesSource": "FNDDS 91723000",
+   "includesFat": false
+  },
+  {
+   "id": "cookie",
+   "name": "Chocolate chip cookie",
+   "aliases": [
+    "cookie",
+    "cookies"
+   ],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 505,
+   "protein": 5.83,
+   "carbs": 59.2,
+   "fat": 29,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 53206020",
+   "nutrientName": "Cookie, chocolate chip, made from home recipe or purchased at a bakery",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 5,
+    "medium": 30,
+    "large": 45
+   },
+   "piecesSource": "FNDDS 53206020",
+   "includesFat": true
+  },
+  {
+   "id": "shortbread",
+   "name": "Shortbread biscuit",
+   "aliases": [
+    "biscuit",
+    "biscuits",
+    "shortbread"
+   ],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 514,
+   "protein": 5.37,
+   "carbs": 63.8,
+   "fat": 26.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 53239000",
+   "nutrientName": "Cookie, shortbread",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 20,
+    "medium": 30,
+    "large": 45
+   },
+   "piecesSource": "FNDDS 53239000",
+   "includesFat": true
+  },
+  {
+   "id": "brownie",
+   "name": "Chocolate brownie",
+   "aliases": [
+    "brownie"
+   ],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 405,
+   "protein": 4.8,
+   "carbs": 63.9,
+   "fat": 16.3,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 53204010",
+   "nutrientName": "Cookie, brownie, without icing",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 30,
+    "medium": 50,
+    "large": 90
+   },
+   "piecesSource": "FNDDS 53204010",
+   "includesFat": true
+  },
+  {
+   "id": "cake",
+   "name": "Cake with icing",
+   "aliases": [
+    "cake",
+    "cupcake",
+    "slice of cake",
+    "birthday cake"
+   ],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 352,
+   "protein": 2.84,
+   "carbs": 53.6,
+   "fat": 14.8,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 53100100",
+   "nutrientName": "Cake or cupcake, NFS",
+   "density": 0.423,
+   "densitySource": "FNDDS 53100100: 1 cup = 100 g",
+   "pieces": {
+    "small": 90,
+    "large": 175
+   },
+   "piecesSource": "FNDDS 53100100",
+   "includesFat": true
+  },
+  {
+   "id": "cheesecake",
+   "name": "Cheesecake",
+   "aliases": [],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 399,
+   "protein": 5.29,
+   "carbs": 34.8,
+   "fat": 26.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 53104500",
+   "nutrientName": "Cheesecake, plain",
+   "density": 0.761,
+   "densitySource": "FNDDS 53104500: 1 cup = 180 g",
+   "pieces": {
+    "medium": 175
+   },
+   "piecesSource": "FNDDS 53104500",
+   "includesFat": true
+  },
+  {
+   "id": "doughnut",
+   "name": "Doughnut",
+   "aliases": [
+    "donut",
+    "puff puff",
+    "bofrot"
+   ],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 426,
+   "protein": 5.52,
+   "carbs": 49.5,
+   "fat": 22.9,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 53520000",
+   "nutrientName": "Doughnut, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 15,
+    "medium": 75
+   },
+   "piecesSource": "FNDDS 53520000",
+   "includesFat": true
+  },
+  {
+   "id": "muffin",
+   "name": "Muffin",
+   "aliases": [],
+   "foodType": "sweets",
+   "state": "cooked",
+   "kcal": 375,
+   "protein": 4.49,
+   "carbs": 53,
+   "fat": 16.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 52301000",
+   "nutrientName": "Muffin, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 70,
+    "medium": 130,
+    "large": 180
+   },
+   "piecesSource": "FNDDS 52301000",
+   "includesFat": true
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar",
+   "aliases": [
+    "white sugar"
+   ],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 400,
+   "protein": 0,
+   "carbs": 100,
+   "fat": 0,
+   "nutrientSource": "FAO WAFCT 2019: 13_002",
+   "nutrientName": "Sugar, white",
+   "density": 0.9,
+   "densitySource": "FAO density v2: Sugar, white (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "aliases": [],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 304,
+   "protein": 0.3,
+   "carbs": 82.4,
+   "fat": 0,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91302010",
+   "nutrientName": "Honey",
+   "density": 1.352,
+   "densitySource": "FNDDS 91302010: 1 cup = 320 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "jam",
+   "name": "Jam",
+   "aliases": [],
+   "foodType": "sweets",
+   "state": "ready",
+   "kcal": 278,
+   "protein": 0.37,
+   "carbs": 68.9,
+   "fat": 0.07,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 91402000",
+   "nutrientName": "Jam",
+   "density": 1.43,
+   "densitySource": "FAO density v2: Jam, sweetened (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "peanut-butter",
+   "name": "Peanut butter",
+   "aliases": [],
+   "foodType": "sauce",
+   "state": "ready",
+   "kcal": 598,
+   "protein": 22.2,
+   "carbs": 22.3,
+   "fat": 51.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 42202000",
+   "nutrientName": "Peanut butter",
+   "density": 1.082,
+   "densitySource": "FNDDS 42202000: 1 tablespoon = 16 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "peanuts",
+   "name": "Peanuts, roasted",
+   "aliases": [
+    "groundnuts",
+    "roasted groundnuts",
+    "roasted peanuts"
+   ],
+   "foodType": "snack",
+   "state": "ready",
+   "kcal": 587,
+   "protein": 24.4,
+   "carbs": 21.3,
+   "fat": 49.7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 42111000",
+   "nutrientName": "Peanuts, NFS",
+   "density": 0.617,
+   "densitySource": "FNDDS 42111000: 1 cup, without shell, NS as to form = 146 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": false
+  },
+  {
+   "id": "almonds",
+   "name": "Almonds",
+   "aliases": [],
+   "foodType": "snack",
+   "state": "ready",
+   "kcal": 607,
+   "protein": 20.3,
+   "carbs": 20.4,
+   "fat": 54,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 42101130",
+   "nutrientName": "Almonds, unsalted",
+   "density": 0.596,
+   "densitySource": "FNDDS 42101130: 1 cup = 141 g",
+   "pieces": {
+    "medium": 1.2
+   },
+   "piecesSource": "FNDDS 42101130",
+   "includesFat": false
+  },
+  {
+   "id": "cashews",
+   "name": "Cashews",
+   "aliases": [
+    "cashew nuts"
+   ],
+   "foodType": "snack",
+   "state": "ready",
+   "kcal": 574,
+   "protein": 15.3,
+   "carbs": 32.7,
+   "fat": 46.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 42104000",
+   "nutrientName": "Cashews, NFS",
+   "density": 0.549,
+   "densitySource": "FNDDS 42104000: 1 cup = 130 g",
+   "pieces": {
+    "medium": 1.5
+   },
+   "piecesSource": "FNDDS 42104000",
+   "includesFat": false
+  },
+  {
+   "id": "crisps",
+   "name": "Potato crisps",
+   "aliases": [
+    "crisps",
+    "potato crisps"
+   ],
+   "foodType": "snack",
+   "state": "ready",
+   "kcal": 532,
+   "protein": 6.39,
+   "carbs": 53.8,
+   "fat": 34,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 71200100",
+   "nutrientName": "Potato chips, plain",
+   "density": 0.09,
+   "densitySource": "FAO density v2: Potato chips (RC)",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "tortilla-chips",
+   "name": "Tortilla chips",
+   "aliases": [
+    "nachos",
+    "doritos"
+   ],
+   "foodType": "snack",
+   "state": "ready",
+   "kcal": 472,
+   "protein": 7.1,
+   "carbs": 67.8,
+   "fat": 20.7,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 54401075",
+   "nutrientName": "Tortilla chips, plain",
+   "density": 0.127,
+   "densitySource": "FNDDS 54401075: 1 cup = 30 g",
+   "pieces": {
+    "medium": 3
+   },
+   "piecesSource": "FNDDS 54401075",
+   "includesFat": true
+  },
+  {
+   "id": "popcorn",
+   "name": "Popcorn",
+   "aliases": [],
+   "foodType": "snack",
+   "state": "ready",
+   "kcal": 518,
+   "protein": 9.13,
+   "carbs": 55,
+   "fat": 30.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 54403001",
+   "nutrientName": "Popcorn, NFS",
+   "density": 0.059,
+   "densitySource": "FNDDS 54403001: 1 cup, popped = 14 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  },
+  {
+   "id": "pizza-cheese",
+   "name": "Cheese pizza",
+   "aliases": [
+    "pizza",
+    "pizza slice",
+    "margherita pizza"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 266,
+   "protein": 11.4,
+   "carbs": 33.3,
+   "fat": 9.69,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58106225",
+   "nutrientName": "Pizza, cheese, from restaurant or fast food, medium crust",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 119
+   },
+   "piecesSource": "FNDDS 58106225",
+   "includesFat": true
+  },
+  {
+   "id": "cheeseburger",
+   "name": "Cheeseburger in a bun",
+   "aliases": [
+    "cheeseburger",
+    "cheese burger"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 296,
+   "protein": 17.9,
+   "carbs": 18.7,
+   "fat": 16.2,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27510155",
+   "nutrientName": "Cheeseburger, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 165
+   },
+   "piecesSource": "FNDDS 27510155",
+   "includesFat": true
+  },
+  {
+   "id": "hamburger",
+   "name": "Hamburger in a bun",
+   "aliases": [
+    "burger",
+    "beef burger",
+    "hamburger"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 288,
+   "protein": 17.5,
+   "carbs": 20.7,
+   "fat": 14.4,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27510521",
+   "nutrientName": "Hamburger, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 145
+   },
+   "piecesSource": "FNDDS 27510521",
+   "includesFat": true
+  },
+  {
+   "id": "chicken-sandwich",
+   "name": "Fried chicken burger",
+   "aliases": [
+    "chicken burger",
+    "chicken sandwich"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 281,
+   "protein": 12.2,
+   "carbs": 27.5,
+   "fat": 13.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27540146",
+   "nutrientName": "Chicken fillet sandwich, fried, from fast food",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 70,
+    "medium": 140,
+    "large": 280
+   },
+   "piecesSource": "FNDDS 27540146",
+   "includesFat": true
+  },
+  {
+   "id": "gyro",
+   "name": "Gyro / doner kebab in bread",
+   "aliases": [
+    "kebab",
+    "doner kebab",
+    "shawarma",
+    "gyros"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 184,
+   "protein": 11.2,
+   "carbs": 18.8,
+   "fat": 6.76,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27516010",
+   "nutrientName": "Gyro sandwich",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 200
+   },
+   "piecesSource": "FNDDS 27516010",
+   "includesFat": true
+  },
+  {
+   "id": "sandwich",
+   "name": "Sandwich, meat and cheese type",
+   "aliases": [
+    "sandwich"
+   ],
+   "foodType": "meal",
+   "state": "ready",
+   "kcal": 287,
+   "protein": 12.8,
+   "carbs": 33.8,
+   "fat": 12,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27500050",
+   "nutrientName": "Sandwich, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 115,
+    "large": 175
+   },
+   "piecesSource": "FNDDS 27500050",
+   "includesFat": true
+  },
+  {
+   "id": "burrito",
+   "name": "Burrito",
+   "aliases": [],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 219,
+   "protein": 11.1,
+   "carbs": 23.9,
+   "fat": 8.54,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58102300",
+   "nutrientName": "Burrito, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 110,
+    "medium": 220,
+    "large": 330
+   },
+   "piecesSource": "FNDDS 58102300",
+   "includesFat": true
+  },
+  {
+   "id": "taco",
+   "name": "Taco",
+   "aliases": [
+    "tacos"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 246,
+   "protein": 15.3,
+   "carbs": 15.6,
+   "fat": 13.6,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58102000",
+   "nutrientName": "Taco, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 50,
+    "medium": 105,
+    "large": 160
+   },
+   "piecesSource": "FNDDS 58102000",
+   "includesFat": true
+  },
+  {
+   "id": "samosa",
+   "name": "Samosa",
+   "aliases": [
+    "samosas"
+   ],
+   "foodType": "snack",
+   "state": "cooked",
+   "kcal": 310,
+   "protein": 5.14,
+   "carbs": 33.2,
+   "fat": 17.5,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58124500",
+   "nutrientName": "Samosa",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 25,
+    "medium": 100
+   },
+   "piecesSource": "FNDDS 58124500",
+   "includesFat": true
+  },
+  {
+   "id": "egg-roll",
+   "name": "Spring roll / egg roll",
+   "aliases": [
+    "spring roll",
+    "spring rolls",
+    "egg roll"
+   ],
+   "foodType": "snack",
+   "state": "cooked",
+   "kcal": 270,
+   "protein": 5.62,
+   "carbs": 30,
+   "fat": 14.1,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58110110",
+   "nutrientName": "Egg roll, meatless",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 13,
+    "medium": 64
+   },
+   "piecesSource": "FNDDS 58110110",
+   "includesFat": true
+  },
+  {
+   "id": "meat-pastry",
+   "name": "Beef pastry with vegetables (empanada)",
+   "aliases": [
+    "meat pie",
+    "empanada",
+    "sausage roll"
+   ],
+   "foodType": "snack",
+   "state": "cooked",
+   "kcal": 291,
+   "protein": 7.19,
+   "carbs": 29.9,
+   "fat": 16,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58116120",
+   "nutrientName": "Empanada, beef, with vegetables",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "small": 35,
+    "medium": 130
+   },
+   "piecesSource": "FNDDS 58116120",
+   "includesFat": true
+  },
+  {
+   "id": "sushi",
+   "name": "Sushi",
+   "aliases": [
+    "sushi roll",
+    "sushi rolls"
+   ],
+   "foodType": "meal",
+   "state": "ready",
+   "kcal": 94,
+   "protein": 2.92,
+   "carbs": 18.4,
+   "fat": 0.67,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 58151100",
+   "nutrientName": "Sushi, NFS",
+   "density": null,
+   "densitySource": null,
+   "pieces": {
+    "medium": 30
+   },
+   "piecesSource": "FNDDS 58151100",
+   "includesFat": false
+  },
+  {
+   "id": "shepherds-pie",
+   "name": "Shepherd's pie",
+   "aliases": [
+    "cottage pie"
+   ],
+   "foodType": "meal",
+   "state": "cooked",
+   "kcal": 123,
+   "protein": 7.64,
+   "carbs": 8.72,
+   "fat": 6.3,
+   "nutrientSource": "USDA FNDDS 2021-2023: FNDDS 27311510",
+   "nutrientName": "Shepherd's pie",
+   "density": 0.845,
+   "densitySource": "FNDDS 27311510: 1 cup = 200 g",
+   "pieces": null,
+   "piecesSource": null,
+   "includesFat": true
+  }
+ ],
+ "missing": [
+  {
+   "name": "Jollof rice",
+   "aliases": [
+    "jollof",
+    "jollof rice"
+   ],
+   "foodType": "rice",
+   "closest": [
+    "tomato-rice",
+    "rice-fish-veg",
+    "fried-rice"
+   ]
+  },
+  {
+   "name": "Egusi soup",
+   "aliases": [
+    "egusi",
+    "egusi soup",
+    "melon seed soup"
+   ],
+   "foodType": "soup_stew",
+   "closest": [
+    "spinach-stew",
+    "groundnut-soup",
+    "palm-oil-stew"
+   ]
+  },
+  {
+   "name": "Eba",
+   "aliases": [
+    "eba",
+    "garri",
+    "gari"
+   ],
+   "foodType": "swallow",
+   "closest": [
+    "gari-tomato",
+    "fufu"
+   ]
+  },
+  {
+   "name": "Amala",
+   "aliases": [
+    "amala"
+   ],
+   "foodType": "swallow",
+   "closest": [
+    "pounded-yam",
+    "fufu"
+   ]
+  },
+  {
+   "name": "Banku",
+   "aliases": [
+    "banku"
+   ],
+   "foodType": "swallow",
+   "closest": [
+    "kenkey",
+    "fufu"
+   ]
+  },
+  {
+   "name": "Suya",
+   "aliases": [
+    "suya",
+    "kilishi"
+   ],
+   "foodType": "meat",
+   "closest": [
+    "goat-grilled",
+    "steak"
+   ]
+  },
+  {
+   "name": "Ogbono soup",
+   "aliases": [
+    "ogbono",
+    "ogbono soup"
+   ],
+   "foodType": "soup_stew",
+   "closest": [
+    "okra-soup",
+    "palm-nut-soup"
+   ]
+  },
+  {
+   "name": "Bitterleaf soup",
+   "aliases": [
+    "bitterleaf soup",
+    "bitter leaf soup",
+    "ofe onugbu"
+   ],
+   "foodType": "soup_stew",
+   "closest": [
+    "spinach-stew",
+    "cassava-leaf-stew"
+   ]
+  },
+  {
+   "name": "Chin chin",
+   "aliases": [
+    "chin chin"
+   ],
+   "foodType": "snack",
+   "closest": [
+    "shortbread",
+    "doughnut"
+   ]
+  },
+  {
+   "name": "Zobo",
+   "aliases": [
+    "zobo",
+    "bissap",
+    "sobolo",
+    "hibiscus drink"
+   ],
+   "foodType": "drink",
+   "closest": [
+    "apple-juice",
+    "cola"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+@import '@ionic/angular/css/ionic.bundle.css';
+@import '@ionic/angular/css/palettes/dark.system.css';
+
+/* Netlify's free plan puts a badge in the bottom-right corner. The tabs sit at the
+   top because of it, and this lets the last button on a page scroll clear of it. */
+ion-content,
+ion-content.ion-padding {
+  --padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
